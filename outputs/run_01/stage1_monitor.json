@@ -1,0 +1,279 @@
+[
+  {
+    "account_id": "A001",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health decline 81\u219272 with active users down 23% over 2 weeks",
+      "Reporting module adoption collapsing (power users 40\u219225)",
+      "Known blocker: dashboard exports missing recent data, customer frustrated",
+      "Renewal in ~15 months but trajectory suggests deterioration will worsen sentiment"
+    ],
+    "opportunities": [
+      "Quick win: resolve missing dashboard export data to restore confidence",
+      "Re-engage power users with restored reporting functionality"
+    ],
+    "recommended_action": "Taylor Chen: Immediately investigate and fix dashboard export data freshness issue (root cause from 2026-04-24 ticket). Prepare fix/workaround plan by 2026-04-29. Schedule follow-up call with customer by 2026-05-01 to demonstrate resolution and re-commit to reporting adoption roadmap.",
+    "confidence": 0.92,
+    "_prefilter_reasons": [
+      "health dropped 81->72",
+      "usage trend declining",
+      "active users -23%"
+    ]
+  },
+  {
+    "account_id": "A002",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health decline 69\u219261 with sustained low NPS (4)",
+      "7 tickets in 30 days; integration stability unresolved since 2026-04-18",
+      "Repeated sync failures blocking core workflow",
+      "Renewal 2026-06-30 (~60 days); stalled integration fix will impact renewal decision"
+    ],
+    "opportunities": [
+      "Escalate integration logs (open follow-up) to unlock blocker and stabilize platform",
+      "Medium expansion signal suggests growth possible if integrations stabilize"
+    ],
+    "recommended_action": "Taylor Chen: Escalate integration sync failures to technical support/engineering TODAY with priority flag. Obtain ETA on logs analysis and fix by 2026-04-29. Schedule 2026-05-01 call with customer to review root cause, ETA, and interim workaround. Target resolution before 2026-05-15 (45 days before renewal).",
+    "confidence": 0.89,
+    "_prefilter_reasons": [
+      "health dropped 69->61",
+      "ticket spike (7/30d)",
+      "low NPS (4)"
+    ]
+  },
+  {
+    "account_id": "A003",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improving 85\u219288; active users +51 and power users +32 over 2 weeks",
+      "NPS 9, 1 ticket; high expansion signal from analytics team",
+      "Open follow-up: share rollout plan for analytics team expansion"
+    ],
+    "recommended_action": "Morgan Lee: Prepare and share best-practice configuration and phased rollout plan for analytics team expansion by 2026-05-02. Schedule kickoff call with analytics stakeholders by 2026-05-05 to confirm resource needs and timeline. Target expansion revenue close by end of Q2.",
+    "confidence": 0.95,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A004",
+    "risk_level": "high",
+    "risk_factors": [
+      "Severe health drop 73\u219254 with active users down 40% over 2 weeks",
+      "Champion departed; new admin onboarding, unclear ownership",
+      "Usage collapsing (power 10\u21924); NPS 3, 5 tickets",
+      "Renewal 2026-08-20; trajectory suggests churn risk if ownership and adoption not resolved immediately"
+    ],
+    "opportunities": [
+      "New admin shows engagement; can be re-engaged champion if onboarded effectively",
+      "Quick win: deliver tailored onboarding materials to stabilize adoption"
+    ],
+    "recommended_action": "Riley Patel: Send comprehensive onboarding materials to new admin by 2026-04-29. Schedule 1:1 onboarding call by 2026-05-01 to clarify goals, assign primary owner, and establish weekly check-ins. Create 90-day adoption recovery plan with clear milestones. Flag for renewal risk review if usage does not stabilize by 2026-06-01.",
+    "confidence": 0.91,
+    "_prefilter_reasons": [
+      "health dropped 73->54",
+      "usage trend declining",
+      "ticket spike (5/30d)",
+      "low NPS (3)",
+      "active users -40%"
+    ]
+  },
+  {
+    "account_id": "A005",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health decline 76\u219267; active users down 15% over 2 weeks",
+      "Renewal imminent: 2026-05-28 (~32 days)",
+      "Executive sponsor requesting usage summary by Friday (2026-04-26) \u2014 HIGH urgency flagged",
+      "Sponsor concerned; needs concise ROI summary to justify renewal"
+    ],
+    "opportunities": [
+      "Open follow-up: prepare renewal value snapshot \u2014 immediate action closes gap",
+      "Medium expansion signal possible if usage value demonstrated clearly"
+    ],
+    "recommended_action": "Morgan Lee: Prepare concise renewal ROI snapshot (usage trends, value delivered, adoption by department) and deliver to executive sponsor by 2026-04-27 (before Friday deadline). Schedule 30-min renewal conversation with sponsor by 2026-04-29 to address concerns and confirm renewal timeline. Recommend exec sponsor business review for 2026-05-05 to reset commitment.",
+    "confidence": 0.94,
+    "_prefilter_reasons": [
+      "health dropped 76->67",
+      "usage trend declining",
+      "active users -15%"
+    ]
+  },
+  {
+    "account_id": "A006",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improving 77\u219282; active users +27%, power users +28% over 2 weeks",
+      "NPS 8, 2 tickets; strong adoption trajectory",
+      "High expansion signal: premium automation use case identified",
+      "Open follow-up: send premium automation options for budget discussion"
+    ],
+    "recommended_action": "Riley Patel: Prepare premium automation options document and business case (ROI, implementation timeline, cost) by 2026-05-01. Schedule 45-min call by 2026-05-05 with sponsor to review options and next steps on budget approval. Position for expansion close by end of Q2.",
+    "confidence": 0.96,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A008",
+    "risk_level": "high",
+    "risk_factors": [
+      "Severe health drop 66\u219248; active users down 19% over 2 weeks",
+      "9 tickets in 30 days (highest in batch); NPS 2, no engagement",
+      "High-value account ($240k) with implementation stalled on SSO blocker",
+      "Renewal 2026-06-12 (~45 days); unresolved technical blocker + deteriorating usage will trigger churn"
+    ],
+    "opportunities": [
+      "Unblocking SSO enables rollout completion and usage recovery",
+      "Open follow-up: coordinate technical escalation on SSO issue"
+    ],
+    "recommended_action": "Morgan Lee: Immediately escalate SSO implementation blocker to technical lead and engineering (priority flag) by 2026-04-28. Obtain detailed root cause analysis and concrete ETA by 2026-04-29. Schedule executive alignment call with customer (sponsor + implementation team) by 2026-05-01 to review blocker, ETA, interim workarounds, and revised rollout timeline. Target SSO resolution by 2026-05-15 to allow usage recovery before renewal.",
+    "confidence": 0.88,
+    "_prefilter_reasons": [
+      "health dropped 66->48",
+      "usage trend declining",
+      "ticket spike (9/30d)",
+      "low NPS (2)",
+      "active users -19%"
+    ]
+  },
+  {
+    "account_id": "A010",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health decline 63\u219258 with active users down 16% over 2 weeks",
+      "6 tickets in 30 days; declining usage in two departments",
+      "Known blocker: report exports not trusted due to data freshness issue (open follow-up)",
+      "Renewal 2026-07-02 (~60 days); user attrition in two departments signals deeper adoption issue"
+    ],
+    "opportunities": [
+      "Root cause (data freshness) is technical and fixable",
+      "Fixing exports can restore confidence and stabilize departmental adoption"
+    ],
+    "recommended_action": "Taylor Chen: Investigate data freshness issue for reporting exports by 2026-04-29. Confirm whether issue is data pipeline latency or export timestamp bug; prepare fix/workaround. Schedule call with both department heads by 2026-05-01 to explain issue, demonstrate fix, and confirm data integrity. Create 30-day adoption recovery plan with weekly check-ins. Escalate to manager if usage does not stabilize by 2026-05-15.",
+    "confidence": 0.87,
+    "_prefilter_reasons": [
+      "health dropped 63->58",
+      "usage trend declining",
+      "ticket spike (6/30d)",
+      "active users -16%"
+    ]
+  },
+  {
+    "account_id": "A011",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improving 80\u219284; active users +23%, power users +30% over 2 weeks",
+      "NPS 8, 1 ticket; strong adoption and sentiment",
+      "High expansion signal: legal ops team interested in advanced workflows",
+      "No prior CRM history suggests opportunity for new engagement"
+    ],
+    "recommended_action": "Morgan Lee: Reach out to legal ops team lead by 2026-05-01 to explore advanced workflows use case. Prepare workflow assessment and recommendation by 2026-05-05. Schedule 45-min discovery call by 2026-05-08 to understand requirements, scope, and timeline. Position for expansion close by Q3.",
+    "confidence": 0.93,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A012",
+    "risk_level": "medium",
+    "risk_factors": [
+      "8 tickets in 30 days (high volume) but health flat 60\u219263 and usage stable",
+      "NPS 4 (low) despite flat usage trend; suggests support friction/confusion",
+      "Permission model unclear; admin confusion driving tickets",
+      "Renewal 2026-08-05 (~100 days); unresolved support friction could accumulate"
+    ],
+    "opportunities": [
+      "Open follow-up: provide permissions guide to reduce ticket volume",
+      "Quick win can improve NPS and sentiment without product changes"
+    ],
+    "recommended_action": "Riley Patel: Prepare comprehensive permissions guide and workflow document by 2026-05-01. Schedule training session with admin team by 2026-05-05 to walk through permission model and common scenarios. Follow up with feedback survey by 2026-05-15 to confirm clarity. Monitor ticket volume for reduction; if tickets remain high, escalate to support lead for root-cause review.",
+    "confidence": 0.85,
+    "_prefilter_reasons": [
+      "ticket spike (8/30d)",
+      "low NPS (4)"
+    ]
+  },
+  {
+    "account_id": "A014",
+    "risk_level": "high",
+    "risk_factors": [
+      "Severe health drop 71\u219252 with active users down 12% over 2 weeks",
+      "Mobile onboarding bug blocking field-team adoption (reported 2026-04-28)",
+      "NPS 3, 4 tickets; negative sentiment from admin",
+      "Renewal imminent: 2026-05-20 (~22 days); product bug + adoption issue will trigger churn"
+    ],
+    "opportunities": [
+      "Mobile onboarding bug is fixable; resolution can restore field-team adoption",
+      "Open follow-up: send mobile onboarding plan (can be accelerated)"
+    ],
+    "recommended_action": "Morgan Lee: URGENT \u2014 Escalate mobile onboarding bug to engineering/product TODAY with priority flag and renewal deadline context. Obtain ETA on fix by 2026-04-29. If fix available before 2026-05-10, deploy and conduct field-team retraining. Schedule immediate call with customer admin by 2026-04-29 to acknowledge issue, confirm fix ETA, and discuss interim workarounds. Schedule renewal confirmation call by 2026-05-15 with primary sponsor to address concerns and secure renewal commitment.",
+    "confidence": 0.9,
+    "_prefilter_reasons": [
+      "health dropped 71->52",
+      "usage trend declining",
+      "low NPS (3)",
+      "active users -12%"
+    ]
+  },
+  {
+    "account_id": "A015",
+    "risk_level": "medium",
+    "risk_factors": [
+      "High expansion signal but open blocker: roadmap dependency for next rollout",
+      "Strategic account ($300k) requires integration roadmap clarity",
+      "Renewal 2026-11-01 (~190 days); roadmap misalignment could delay expansion or trigger skepticism"
+    ],
+    "opportunities": [
+      "Flat usage (stable platform engagement); strong expansion appetite",
+      "Roadmap clarity unlocks next rollout phase and expansion revenue"
+    ],
+    "recommended_action": "Riley Patel: Escalate integrations roadmap question to product/leadership by 2026-04-29. Obtain clarity on roadmap priorities, timeline, and customer-specific dependencies by 2026-05-02. Schedule 60-min roadmap alignment call with customer technical lead and sponsor by 2026-05-08 to confirm alignment and next rollout milestones. Position expansion close for Q3.",
+    "confidence": 0.82,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A017",
+    "risk_level": "high",
+    "risk_factors": [
+      "Severe health drop 64\u219246 with active users down 24% over 2 weeks",
+      "6 tickets in 30 days; NPS 2, negative sentiment",
+      "No clear champion or stakeholder owner; reactivation call blocked",
+      "Renewal 2026-07-22 (~85 days); churn risk is material if ownership and use case not reset"
+    ],
+    "opportunities": [
+      "Open follow-up: identify new sponsor and propose reset",
+      "Opportunity to rebuild use case and recommit if champion engaged"
+    ],
+    "recommended_action": "Morgan Lee: Schedule call with customer contact by 2026-04-30 to identify new champion/sponsor and understand current business priorities. Conduct mini-needs assessment by 2026-05-05 to define realistic use case and rollout roadmap. Prepare reset proposal (scope, timeline, expected outcomes) by 2026-05-07. Schedule reactivation meeting with new sponsor by 2026-05-10. Flag for churn risk review if sponsor not identified by 2026-05-07.",
+    "confidence": 0.86,
+    "_prefilter_reasons": [
+      "health dropped 64->46",
+      "usage trend declining",
+      "ticket spike (6/30d)",
+      "low NPS (2)",
+      "active users -24%"
+    ]
+  },
+  {
+    "account_id": "A018",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improving 79\u219286; active users +46%, power users +26% over 2 weeks",
+      "NPS 9, 2 tickets; strong sentiment and engagement",
+      "High expansion signal: platform team expansion interest",
+      "Open follow-up: draft phased rollout approach for multi-team expansion"
+    ],
+    "recommended_action": "Riley Patel: Prepare governance plan and phased rollout approach for multi-team expansion by 2026-05-01. Schedule 60-min expansion planning call with platform team lead and sponsor by 2026-05-06 to confirm scope, resource needs, and timeline. Target expansion agreement and kickoff by end of Q2 for revenue recognition.",
+    "confidence": 0.97,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  }
+]

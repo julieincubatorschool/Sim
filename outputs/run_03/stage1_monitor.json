@@ -1,0 +1,290 @@
+[
+  {
+    "account_id": "A001",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health declined 81\u219272 over 14 days",
+      "Active users declining sharply (-23% over 2 weeks)",
+      "Reporting module adoption collapse (power users 40\u219225)",
+      "Customer frustrated with missing dashboard exports; blocker unresolved since 2026-04-21",
+      "NPS 6 indicates low satisfaction",
+      "Renewal 2026-07-15 (11 weeks); at-risk per notes"
+    ],
+    "opportunities": [
+      "Dashboard export fix is a clear, achievable blocker removal that could restore reporting adoption",
+      "High-touch intervention from CSM Taylor Chen with technical support can reverse trend before renewal"
+    ],
+    "recommended_action": "Escalate dashboard export data issue to product/engineering by 2026-04-29 with target resolution by 2026-05-06. CSM Taylor Chen to schedule renewal health check-in with stakeholder immediately after fix deployment; prepare case study on reporting ROI to re-engage module adoption.",
+    "confidence": 0.92,
+    "_prefilter_reasons": [
+      "health dropped 81->72",
+      "usage trend declining",
+      "active users -23%"
+    ]
+  },
+  {
+    "account_id": "A002",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health declined 69\u219261 in 14 days",
+      "7 tickets in 30 days (spike) with multiple unresolved integration issues",
+      "NPS 4 indicates strong dissatisfaction",
+      "Integration blockers (sync failures) remain unresolved since 2026-04-18",
+      "Renewal 2026-06-30 (10 weeks); enterprise contract $128k at material risk"
+    ],
+    "opportunities": [
+      "Integration logs escalation (committed follow-up) can unblock technical stall",
+      "Stabilizing data sync directly addresses root cause of tickets and NPS decline"
+    ],
+    "recommended_action": "Escalate integration logs to technical support lead by 2026-04-29; assign owner for root-cause analysis and propose fix timeline by 2026-05-02. CSM Taylor Chen to conduct renewal readiness call on 2026-05-06 with integration status and recovery plan. Medium expansion signal should be deferred until stability restored.",
+    "confidence": 0.88,
+    "_prefilter_reasons": [
+      "health dropped 69->61",
+      "ticket spike (7/30d)",
+      "low NPS (4)"
+    ]
+  },
+  {
+    "account_id": "A003",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improved 85\u219288; active users growing 243\u2192294 (+21%)",
+      "NPS 9 and high expansion signal indicate strong satisfaction and growth readiness",
+      "Analytics team expansion explicitly requested; rollout plan follow-up due",
+      "Enterprise contract $210k; long renewal window (2026-12-01) allows measured expansion"
+    ],
+    "recommended_action": "CSM Morgan Lee to deliver best-practice rollout plan and configuration guidance by 2026-05-02. Schedule expansion scoping call for 2026-05-08 with analytics stakeholders to define use cases, timeline, and success metrics. Position as strategic growth initiative.",
+    "confidence": 0.95,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A004",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health collapsed 73\u219254 in 14 days (19-point drop)",
+      "Active users declined -40% (25\u219215) over 2 weeks; power users 10\u21924",
+      "NPS 3 indicates severe dissatisfaction",
+      "Champion departure creates ownership vacuum; new admin onboarding request suggests instability",
+      "Renewal 2026-08-20 (16 weeks); SMB contract $18k at material churn risk"
+    ],
+    "opportunities": [
+      "New admin engagement is a recovery opening; onboarding materials promised follow-up can rebuild foundation",
+      "Ownership transition is manageable if CSM Riley Patel re-establishes stakeholder champion quickly"
+    ],
+    "recommended_action": "CSM Riley Patel to deliver tailored onboarding package and schedule 1:1 with new admin by 2026-04-30. Conduct stakeholder mapping call to identify and align with new champion by 2026-05-06. Propose 4-week engagement plan focused on quick wins (e.g., most-used workflows) to stabilize usage before renewal risk window.",
+    "confidence": 0.85,
+    "_prefilter_reasons": [
+      "health dropped 73->54",
+      "usage trend declining",
+      "ticket spike (5/30d)",
+      "low NPS (3)",
+      "active users -40%"
+    ]
+  },
+  {
+    "account_id": "A005",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health declined 76\u219267 in 14 days",
+      "Active users declining (-15% over 2 weeks); power user engagement softening",
+      "NPS 5 indicates dissatisfaction",
+      "Renewal imminent 2026-05-28 (34 days); executive sponsor requesting renewal usage summary by Friday (2026-05-01)",
+      "Enterprise contract $175k; renewal is critical",
+      "Usage declining into renewal window; ROI proof required but not yet delivered"
+    ],
+    "opportunities": [
+      "High-priority exec request creates clear deadline and stakeholder engagement opportunity",
+      "Usage review can identify and quantify value drivers before renewal decision"
+    ],
+    "recommended_action": "CSM Morgan Lee to deliver renewal value snapshot (ROI summary, usage highlights, expansion opportunity) by 2026-05-01 end-of-day, addressing executive sponsor's Friday deadline. Schedule renewal discussion with sponsor by 2026-05-02 to discuss usage value, renewal terms, and expansion roadmap. Prepare data showing high-impact use cases and users to counter declining trend narrative.",
+    "confidence": 0.89,
+    "_prefilter_reasons": [
+      "health dropped 76->67",
+      "usage trend declining",
+      "active users -15%"
+    ]
+  },
+  {
+    "account_id": "A006",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improved 77\u219282; active users growing 77\u219298 (+27%)",
+      "NPS 8 and strong adoption indicate high satisfaction",
+      "High expansion signal for premium automation features",
+      "Mid-market contract $65k with renewal 2026-09-30 (23 weeks); long window for expansion closure",
+      "Budget-approval blocker is a sales motion, not a technical or adoption risk"
+    ],
+    "recommended_action": "CSM Riley Patel to send premium automation options with ROI business case by 2026-05-02. Schedule expansion exploration call with stakeholders and finance contact by 2026-05-08 to discuss use case, budget timeline, and implementation plan. Position as high-confidence upsell given strong usage and NPS.",
+    "confidence": 0.93,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A008",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health collapsed 66\u219248 in 14 days (18-point drop)",
+      "Active users declining sharply (-19% over 2 weeks); power user engagement eroding",
+      "9 tickets in 30 days (highest in batch); NPS 2 indicates severe dissatisfaction",
+      "Implementation blockers (SSO) remain unresolved since 2026-04-17; CSM escalation promised but status unclear",
+      "Renewal 2026-06-12 (14 weeks); enterprise contract $240k at high churn risk"
+    ],
+    "opportunities": [
+      "SSO blocker is technical and resolvable if escalation is properly resourced and tracked",
+      "Enterprise customer with dedicated CSM Morgan Lee; strong relationship recovery possible if blockers clear"
+    ],
+    "recommended_action": "Escalate SSO implementation blocker to technical leadership with executive visibility by 2026-04-29. CSM Morgan Lee to obtain committed timeline and recovery plan from technical lead by 2026-05-01. Schedule customer business review by 2026-05-06 with implementation status, revised rollout timeline, and executive sponsorship commitment. Monitor weekly until SSO deployed and usage stabilizes.",
+    "confidence": 0.82,
+    "_prefilter_reasons": [
+      "health dropped 66->48",
+      "usage trend declining",
+      "ticket spike (9/30d)",
+      "low NPS (2)",
+      "active users -19%"
+    ]
+  },
+  {
+    "account_id": "A010",
+    "risk_level": "medium",
+    "risk_factors": [
+      "Health declined 63\u219258 in 14 days",
+      "Active users declining (-16% over 2 weeks); usage drop concentrated in reporting module",
+      "6 tickets in 30 days; NPS 5 indicates moderate dissatisfaction",
+      "Report export trust issue identified (2026-04-24); root cause (data freshness) not yet investigated",
+      "Renewal 2026-07-02 (9 weeks); mid-market contract $74k at moderate risk"
+    ],
+    "opportunities": [
+      "Blocker is data-quality issue in reporting; investigation can pinpoint root cause and enable rapid fix",
+      "Two-department usage drop suggests specific workflow or feature gap, not systemic problem"
+    ],
+    "recommended_action": "CSM Taylor Chen to escalate data freshness investigation to product/data team by 2026-04-29 with target diagnosis by 2026-05-02. Once root cause identified, schedule reporting deep-dive with customer stakeholders to validate fix and rebuild confidence. Prepare usage recovery plan targeting both departments by 2026-05-08.",
+    "confidence": 0.8,
+    "_prefilter_reasons": [
+      "health dropped 63->58",
+      "usage trend declining",
+      "ticket spike (6/30d)",
+      "active users -16%"
+    ]
+  },
+  {
+    "account_id": "A011",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improved 80\u219284 in 14 days",
+      "Active users growing 79\u219297 (+23%); strong power-user engagement 43\u219256 (+30%)",
+      "NPS 8 and minimal tickets indicate high satisfaction and engagement",
+      "High expansion signal from legal ops team on advanced workflows",
+      "Mid-market contract $56k with renewal 2026-12-15 (32 weeks); long expansion runway"
+    ],
+    "recommended_action": "CSM Morgan Lee to schedule advanced workflows exploration call with legal ops stakeholders by 2026-05-02. Gather use case requirements, timeline, and success metrics. Prepare expansion proposal with configuration and training plan by 2026-05-10. Position as premium feature upsell given strong adoption trend.",
+    "confidence": 0.94,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A012",
+    "risk_level": "medium",
+    "risk_factors": [
+      "8 tickets in 30 days (second-highest in batch); NPS 4 indicates dissatisfaction",
+      "Permission model unclear; admin confusion driving tickets",
+      "Health stable but low at 60\u219263; usage remains flat despite strong active-user count (enterprise 268 users)"
+    ],
+    "opportunities": [
+      "Ticket spike is driven by a specific, resolvable blocker: permission model documentation",
+      "Usage is holding steady; adoption is not eroding, just not expanding",
+      "Permissions guide follow-up (committed 2026-04-23) can reduce ticket volume and NPS impact"
+    ],
+    "recommended_action": "CSM Riley Patel to deliver comprehensive permissions guide and admin training by 2026-05-01. Schedule permissions troubleshooting session with admin by 2026-05-03 to ensure clarity and reduce support burden. Monitor ticket volume in week of 2026-05-06 to confirm resolution. Enterprise contract $190k and renewal 2026-08-05 (17 weeks) allows measured recovery.",
+    "confidence": 0.84,
+    "_prefilter_reasons": [
+      "ticket spike (8/30d)",
+      "low NPS (4)"
+    ]
+  },
+  {
+    "account_id": "A014",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health collapsed 71\u219252 in 14 days (19-point drop)",
+      "Active users declining (-12% over 2 weeks); power users erratic (37\u219230\u219233)",
+      "NPS 3 indicates severe dissatisfaction",
+      "Mobile onboarding bug reported 2026-04-28 (today); unresolved blocker affecting field-team adoption",
+      "Renewal imminent 2026-05-20 (22 days); mid-market contract $83k at critical churn risk"
+    ],
+    "opportunities": [
+      "Mobile onboarding bug is a technical issue with a fix; resolution can directly restore field-team usage",
+      "Mobile adoption blocker follow-up (committed 2026-04-16) aligns with urgent renewal timeline"
+    ],
+    "recommended_action": "Escalate mobile onboarding bug to product/engineering with critical priority by 2026-04-29 (same day). Target hotfix deployment by 2026-05-02. CSM Morgan Lee to contact customer stakeholder immediately (by 2026-04-30) with bug status, workaround, and committed fix timeline. Schedule renewal call for 2026-05-05 after fix deployment to restore confidence. Prepare mobile rollout plan to rebuild field-team adoption post-fix.",
+    "confidence": 0.88,
+    "_prefilter_reasons": [
+      "health dropped 71->52",
+      "usage trend declining",
+      "low NPS (3)",
+      "active users -12%"
+    ]
+  },
+  {
+    "account_id": "A015",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improved 77\u219279 in 14 days; enterprise contract $300k with longest renewal window (2026-11-01, 25 weeks)",
+      "NPS 6 and low ticket count (4/30d) indicate stable relationship",
+      "High expansion signal with integrations roadmap concern; roadmap question is strategic and resolvable",
+      "Integrations dependency is a product roadmap question, not a blocker"
+    ],
+    "recommended_action": "CSM Riley Patel to escalate integrations roadmap question to product leadership by 2026-05-01 with goal of confirming timeline and dependency status. Schedule roadmap alignment call with customer by 2026-05-07 to discuss next rollout phase and integration support. Use strategic account relationship to inform product planning while moving expansion forward.",
+    "confidence": 0.91,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  },
+  {
+    "account_id": "A017",
+    "risk_level": "high",
+    "risk_factors": [
+      "Health collapsed 64\u219246 in 14 days (18-point drop)",
+      "Active users declining sharply (-24% over 2 weeks); power users near zero (7\u21925\u21923)",
+      "NPS 2 indicates severe dissatisfaction; 6 tickets in 30 days",
+      "No clear stakeholder champion or use case; ownership vacuum since reactivation call (2026-04-09)",
+      "Renewal 2026-07-22 (15 weeks); SMB contract $16k at high churn risk"
+    ],
+    "opportunities": [
+      "Reactivation call follow-up (committed 2026-04-09) was to identify new sponsor and propose reset; this must be executed",
+      "SMB customer with low contract value but recoverable if champion and use case re-established"
+    ],
+    "recommended_action": "CSM Morgan Lee to identify and contact potential new sponsor by 2026-04-30. Propose reset engagement plan with focused use case by 2026-05-02 (e.g., specific department workflow, quick win). Schedule discovery call with new sponsor for 2026-05-05 to rebuild engagement and clarify success metrics. If no sponsor identified by 2026-05-07, flag for renewal risk review.",
+    "confidence": 0.79,
+    "_prefilter_reasons": [
+      "health dropped 64->46",
+      "usage trend declining",
+      "ticket spike (6/30d)",
+      "low NPS (2)",
+      "active users -24%"
+    ]
+  },
+  {
+    "account_id": "A018",
+    "risk_level": "low",
+    "risk_factors": [],
+    "opportunities": [
+      "Health improved 79\u219286 in 14 days; active users growing 244\u2192290 (+19%)",
+      "NPS 9 and minimal tickets (2/30d) indicate high satisfaction and engagement",
+      "High expansion signal with multi-team rollout interest; governance plan blocker is resolvable",
+      "Enterprise contract $260k with long renewal window (2026-10-30, 26 weeks); strong expansion runway"
+    ],
+    "recommended_action": "CSM Riley Patel to draft phased rollout and governance approach by 2026-05-02 per committed follow-up (2026-04-26). Schedule expansion exploration call with platform team and stakeholders by 2026-05-07 to finalize rollout phases, timeline, and success metrics. Position as strategic growth opportunity with executive sponsorship.",
+    "confidence": 0.96,
+    "_prefilter_reasons": [
+      "high expansion signal"
+    ]
+  }
+]

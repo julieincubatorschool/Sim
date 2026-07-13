@@ -1,0 +1,82 @@
+{
+  "ranked": [
+    {
+      "account_id": "A008",
+      "priority_score": 0.99,
+      "reason": "Highest contract value in portfolio ($240k) with severe health collapse (66\u219248), critically low NPS (2), highest ticket volume (9/30d), and an unresolved SSO implementation blocker since 2026-04-17 escalated but not fixed. Renewal in ~6 weeks (2026-06-12) \u2014 compounding churn signals with almost no time buffer. Needs senior CS + engineering escalation today."
+    },
+    {
+      "account_id": "A005",
+      "priority_score": 0.97,
+      "reason": "Renewal in ~32 days ($175k enterprise). Executive sponsor's ROI summary request from 2026-04-26 is overdue \u2014 direct sponsor-facing commitment being missed. Health declining (76\u219267), usage down, NPS low. Immediate senior attention required to deliver ROI snapshot and salvage sponsor confidence before renewal."
+    },
+    {
+      "account_id": "A014",
+      "priority_score": 0.95,
+      "reason": "Renewal in ~22 days, the most imminent in the batch ($83k). NPS critically low (3), health collapsed 71\u219252, and a newly reported mobile onboarding bug (2026-04-28) is unresolved and central to the account's core use case (field-team mobile adoption). Extremely tight window to act."
+    },
+    {
+      "account_id": "A002",
+      "priority_score": 0.9,
+      "reason": "$128k enterprise account, renewal in ~8 weeks. Integration stability blocker escalated 2026-04-18 remains unresolved, driving a ticket spike (7/30d, 4 unresolved) and low NPS (4). Flat usage is masking real friction \u2014 needs technical resolution before renewal conversations begin."
+    },
+    {
+      "account_id": "A004",
+      "priority_score": 0.85,
+      "reason": "Most severe usage collapse in batch (active users -40%, power users near zero) triggered by champion departure with unclear new admin ownership. Renewal in ~15 weeks ($18k, low ACV) gives some runway, but stabilization must start now via structured onboarding before engagement fully erodes."
+    },
+    {
+      "account_id": "A001",
+      "priority_score": 0.82,
+      "reason": "Health declining fast (81\u219272), reporting/export blocker unresolved since 2026-04-21, frustrated sentiment and low NPS (6). Renewal ~11 weeks out ($42k) \u2014 enough time to recover if the export bug is fixed promptly, but momentum is currently negative."
+    },
+    {
+      "account_id": "A012",
+      "priority_score": 0.68,
+      "reason": "High-value account ($190k) with elevated ticket load (8/30d) and low NPS (4) tied to permissions/admin confusion. Usage is flat rather than declining and renewal is ~16 weeks out, giving buffer, but support friction is masking expansion upside that could be unlocked with a fix."
+    },
+    {
+      "account_id": "A017",
+      "priority_score": 0.62,
+      "reason": "Low ACV ($16k) but high preventable-churn risk: no clear stakeholder owner, reactivation blocker open 19 days, NPS critically low (2), power users -57%. Renewal ~12 weeks out \u2014 needs a sponsor-identification push soon, but lower dollar impact than accounts above."
+    },
+    {
+      "account_id": "A010",
+      "priority_score": 0.55,
+      "reason": "Medium-risk account ($74k) with a reporting data-freshness/trust issue (2026-04-24) mirroring A001's root cause. Renewal ~9 weeks out. Fixable with the same technical remediation as A001 \u2014 bundle for efficiency."
+    },
+    {
+      "account_id": "A003",
+      "priority_score": 0.25,
+      "reason": "Low risk, strong health trend, high NPS (9). Genuine opportunity: analytics rollout blocked on best-practice configuration guidance (since 2026-04-25). Ample renewal runway (~7 months) \u2014 route to CSM for expansion follow-up, not urgent."
+    },
+    {
+      "account_id": "A018",
+      "priority_score": 0.22,
+      "reason": "Low risk, strong upward trend, high NPS (9). Multi-team rollout expansion signal blocked on governance plan (since 2026-04-26). $260k strategic account \u2014 worth proactive CSM follow-up to unblock expansion, no urgency."
+    },
+    {
+      "account_id": "A006",
+      "priority_score": 0.2,
+      "reason": "Low risk, strong momentum (health 77\u219282). Premium automation expansion blocked only on customer-side budget approval \u2014 CSM should nurture but no action required from CS side beyond periodic check-in."
+    },
+    {
+      "account_id": "A015",
+      "priority_score": 0.18,
+      "reason": "Low risk, stable, largest contract in portfolio ($300k). Integrations roadmap inquiry blocked on internal roadmap dependency \u2014 route to product/CSM for expansion follow-up; renewal not until ~6 months out."
+    },
+    {
+      "account_id": "A011",
+      "priority_score": 0.12,
+      "reason": "Low risk, strong health trend, high NPS. Legal ops workflow inquiry is an early-stage expansion signal with no urgency; renewal ~8 months out."
+    }
+  ],
+  "portfolio_patterns": [
+    "Reporting/export data-freshness issues are a recurring root cause across A001, A010, and (adjacent) A003's config gap \u2014 suggests a systemic product/data-pipeline issue in the reporting module worth a platform-level fix rather than one-off account remediation.",
+    "Unresolved technical/integration blockers sitting for 1-3+ weeks before escalation appear across A002 (integration sync), A008 (SSO), A014 (mobile bug), and A012 (permissions) \u2014 indicates a support/eng escalation SLA gap; several of these blockers were flagged over a week ago with no resolution.",
+    "Champion/stakeholder loss driving churn risk appears in A004 (champion departed) and A017 (no clear stakeholder owner) \u2014 both need a structured 'reactivation/re-onboarding' playbook for stakeholder transitions.",
+    "Three accounts (A005, A014, A008) have renewals inside 6 weeks combined with high/critical risk signals and overdue commitments \u2014 a concentrated near-term renewal risk cluster worth a joint leadership review this week.",
+    "Expansion signals are piling up behind non-technical/internal blockers (A003 config guidance, A006 budget approval, A015 roadmap dependency, A018 governance plan, A012 permissions clarity) \u2014 a lightweight 'unblock expansion' playbook could convert several of these quickly with low effort."
+  ],
+  "confidence": 0.84
+}

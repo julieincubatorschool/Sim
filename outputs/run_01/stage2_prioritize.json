@@ -1,0 +1,82 @@
+{
+  "ranked": [
+    {
+      "account_id": "A014",
+      "priority_score": 0.97,
+      "reason": "Renewal in ~22 days (soonest in batch) with severe health drop 71\u219252, NPS 3, and an unresolved mobile onboarding bug blocking field-team adoption since 2026-04-28. Highest urgency: fix must be accelerated and champion/admin sentiment addressed before renewal conversation."
+    },
+    {
+      "account_id": "A005",
+      "priority_score": 0.95,
+      "reason": "Renewal in ~32 days, $175k contract, exec sponsor explicitly requested a usage/ROI summary by Friday 2026-04-26 (flagged HIGH urgency). Deadline is imminent and directly tied to renewal justification \u2014 highest time-pressure action item in portfolio."
+    },
+    {
+      "account_id": "A008",
+      "priority_score": 0.93,
+      "reason": "Largest contract at risk ($240k), renewal in ~45 days, health collapsed 66\u219248, NPS 2, highest ticket volume (9) in batch, and implementation stalled on unresolved SSO blocker. Combination of contract size, proximity, and stalled technical rollout makes this critical."
+    },
+    {
+      "account_id": "A002",
+      "priority_score": 0.88,
+      "reason": "Second-largest contract ($128k), renewal in ~60 days, NPS 4, and integration sync failures unresolved since 2026-04-18 blocking core workflow. Existing open follow-up (escalate integration logs) must be closed out now to protect renewal."
+    },
+    {
+      "account_id": "A004",
+      "priority_score": 0.82,
+      "reason": "Most severe usage collapse in the batch (active users -40%, power users 10\u21924) driven by champion departure and unclear new-admin ownership. Lower contract value ($18k) but churn trajectory is steep; new admin engagement is a narrow window to re-anchor the account before 2026-08-20 renewal."
+    },
+    {
+      "account_id": "A001",
+      "priority_score": 0.74,
+      "reason": "Reporting module adoption collapsing (power users 40\u219225) with a known, fixable blocker (missing dashboard export data). Renewal is distant (~15 months), tempering urgency, but early deterioration trend and power-user disengagement warrant prompt intervention before it compounds."
+    },
+    {
+      "account_id": "A010",
+      "priority_score": 0.7,
+      "reason": "Two departments showing usage attrition tied to a known, fixable data-freshness/export trust issue; renewal in ~60 days. Root cause is technical and addressable \u2014 prioritize fix to prevent broader departmental churn."
+    },
+    {
+      "account_id": "A017",
+      "priority_score": 0.65,
+      "reason": "Severe health decline (64\u219246) and negative sentiment (NPS 2), but reactivation is blocked by lack of a stakeholder/champion \u2014 this is a relationship-rebuild problem, not urgent by renewal timing (~85 days) though contract value is small ($16k). Needs sponsor identification before further outreach is useful."
+    },
+    {
+      "account_id": "A012",
+      "priority_score": 0.55,
+      "reason": "High-value account ($190k) with elevated ticket volume (8) and low NPS (4) despite flat/stable usage \u2014 friction is from permission-model confusion, not product failure. Renewal is ~100 days out; a quick-win guide can resolve this without urgent escalation."
+    },
+    {
+      "account_id": "A015",
+      "priority_score": 0.5,
+      "reason": "Largest contract in portfolio ($300k) with strong expansion appetite blocked by roadmap-dependency ambiguity. Not a churn risk (usage stable, renewal ~190 days out) but the expansion opportunity and strategic account status justify proactive roadmap clarity soon."
+    },
+    {
+      "account_id": "A018",
+      "priority_score": 0.35,
+      "reason": "Healthy, improving account ($260k) with high expansion signal (platform team) and an open follow-up (phased rollout draft) \u2014 should be progressed to capture expansion revenue, but no risk urgency."
+    },
+    {
+      "account_id": "A006",
+      "priority_score": 0.3,
+      "reason": "Strong upward trajectory and high expansion signal (premium automation); open follow-up to send options for budget discussion should be actioned to convert momentum into revenue, no risk concern."
+    },
+    {
+      "account_id": "A003",
+      "priority_score": 0.22,
+      "reason": "Healthy and improving with high expansion signal from analytics team; open follow-up (rollout plan) should be completed to capture growth, but account is low risk and not time-sensitive."
+    },
+    {
+      "account_id": "A011",
+      "priority_score": 0.18,
+      "reason": "Strong health and expansion interest from legal ops team; lack of prior CRM history is an opportunity for deeper engagement, not a risk. Low urgency."
+    }
+  ],
+  "portfolio_patterns": [
+    "Export/reporting data-trust issues recurring across A001, A010, and (related integration-stability theme) A002 \u2014 suggests a systemic reporting/data-freshness reliability problem worth a product/eng-level review rather than one-off fixes.",
+    "Stalled technical blockers directly tied to near-term renewals: A002 (integration sync), A008 (SSO), A014 (mobile onboarding bug), A004 (champion/onboarding gap) \u2014 indicates implementation/escalation queue may be under-resourced or slow relative to renewal timelines; consider a cross-account technical escalation sprint.",
+    "Champion/ownership vacuum pattern across A004 and A017 \u2014 both have lost or lack a clear stakeholder, and both show steep usage collapse; playbook for champion-loss reactivation could be applied to both.",
+    "High-ticket-volume-with-low-NPS-despite-stable-usage pattern in A012 (8 tickets, NPS 4, flat usage) resembles a milder version of A008's dynamic \u2014 early warning that support friction alone (not usage decline) can erode sentiment; proactive self-serve documentation could reduce ticket load portfolio-wide.",
+    "A cluster of accounts (A003, A006, A011, A018) show simultaneous high expansion signal and improving health with pending 'send materials/rollout plan' follow-ups \u2014 batch-processing these expansion offers this week could capture multiple bookings with low incremental effort."
+  ],
+  "confidence": 0.85
+}

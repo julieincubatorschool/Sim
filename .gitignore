@@ -1,0 +1,10 @@
+# never commit secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# keep outputs + logs (they are deliverables), but ignore scratch
+*.tmp

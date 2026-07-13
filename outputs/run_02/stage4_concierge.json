@@ -1,0 +1,315 @@
+[
+  {
+    "checkin_id": "C001",
+    "account_id": "A008",
+    "meeting_brief": {
+      "goals": [
+        "Resolve SSO failures and unblock implementation rollout",
+        "Restore executive confidence ahead of 2026-06-12 renewal"
+      ],
+      "risks": [
+        "Renewal in ~5 weeks with health score dropped 66->48 and NPS at 2 \u2014 high churn risk",
+        "Implementation still blocked by recurring SSO error for admin users, three consecutive weeks of declining usage (301->245 active)",
+        "Executive sponsor sentiment is frustrated; 9 tickets in 30 days signals broader strain",
+        "No confirmed resolution date for SSO issue despite prior commitment to technical escalation"
+      ],
+      "talking_points": [
+        "Open with status of technical escalation promised on 2026-04-17 \u2014 confirm whether SSO root cause is identified",
+        "Present a concrete rollout unblock plan with dated milestones, not just a status update",
+        "Directly address executive sponsor's frustration; acknowledge the delay and its business impact",
+        "Propose an executive-level recovery call or exec sponsor touchpoint before renewal date",
+        "Set explicit next checkpoint date tied to SSO fix verification"
+      ],
+      "follow_ups_carried_forward": [
+        "CSM to coordinate technical escalation for SSO blockers (committed 2026-04-17, not yet confirmed resolved)",
+        "Follow up on recurring SSO error for admin users confirmed by Support (2026-04-30 ticket)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.9
+  },
+  {
+    "checkin_id": "C002",
+    "account_id": "A005",
+    "meeting_brief": {
+      "goals": [
+        "Demonstrate measurable usage value to secure renewal",
+        "Deliver concise ROI/usage summary requested by executive sponsor"
+      ],
+      "risks": [
+        "Renewal due 2026-05-28 (under 3 weeks) with declining usage trend (299->255 active over 3 weeks)",
+        "Health score dropped 76->67 and sponsor sentiment is 'concerned'",
+        "Explicit deadline (\"by Friday\") for renewal usage summary may already be at risk if not yet delivered"
+      ],
+      "talking_points": [
+        "Confirm delivery status of the renewal usage/value summary requested by the executive sponsor",
+        "Walk through ROI summary highlighting adoption strengths despite declining raw usage numbers",
+        "Proactively address the usage decline trend with a plan or explanation before sponsor raises it",
+        "Reinforce medium expansion signal as a positive counterpoint to declining usage",
+        "Align on renewal timeline and any commercial next steps given the 2026-05-28 date"
+      ],
+      "follow_ups_carried_forward": [
+        "Prepare renewal value snapshot (committed 2026-04-23)",
+        "Deliver executive sponsor's requested renewal usage summary by Friday (2026-04-26 ticket, high priority)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.88
+  },
+  {
+    "checkin_id": "C003",
+    "account_id": "A014",
+    "meeting_brief": {
+      "goals": [
+        "Increase field-team mobile onboarding adoption",
+        "Ensure renewal proceeds smoothly despite adoption issue"
+      ],
+      "risks": [
+        "Renewal imminent (2026-05-20, ~2 weeks out) with health score down 71->52 and NPS at 3",
+        "Mobile onboarding bug reported by admin may directly affect renewal decision (per 2026-04-28 ticket)",
+        "Usage declining across active and power users for three consecutive weeks (99->87 active)"
+      ],
+      "talking_points": [
+        "Confirm status of mobile onboarding plan promised on 2026-04-16 \u2014 was it sent, and has it been reviewed?",
+        "Address the specific bug preventing mobile users from completing onboarding steps; get engineering ETA if unresolved",
+        "Discuss renewal timeline directly given proximity and negative sentiment risk",
+        "Identify any commercial or success-plan levers to offset adoption friction before renewal date"
+      ],
+      "follow_ups_carried_forward": [
+        "Send mobile onboarding plan (committed 2026-04-16)",
+        "Resolve/update on mobile onboarding bug reported 2026-04-28, flagged as possibly affecting renewal"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "checkin_id": "C004",
+    "account_id": "A003",
+    "meeting_brief": {
+      "goals": [
+        "Roll out platform to analytics team",
+        "Establish best-practice configuration for new department"
+      ],
+      "risks": [
+        "No material risk \u2014 health improving (85->88), NPS 9, usage growing consistently, only 1 ticket in 30 days"
+      ],
+      "talking_points": [
+        "Deliver the rollout plan committed on 2026-04-25 for the analytics team",
+        "Review best-practice configuration recommendations for the new department setup",
+        "Explore scope and timeline for expansion given high expansion signal and strong growth trend",
+        "Ask about additional teams/departments that may follow analytics as future expansion"
+      ],
+      "follow_ups_carried_forward": [
+        "Share rollout plan for analytics team (committed 2026-04-25)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.93
+  },
+  {
+    "checkin_id": "C005",
+    "account_id": "A006",
+    "meeting_brief": {
+      "goals": [
+        "Assess premium automation use case fit",
+        "Explore premium-feature expansion opportunity"
+      ],
+      "risks": [
+        "No material risk \u2014 health improving (77->82), NPS 8, usage growing steadily, only 2 tickets in 30 days",
+        "Budget approval remains an open blocker for expansion, not a retention risk"
+      ],
+      "talking_points": [
+        "Deliver premium automation options/materials committed on 2026-04-22",
+        "Directly address automation feature limits question raised in the 2026-04-24 ticket",
+        "Discuss budget approval process/timeline to help move expansion forward",
+        "Identify specific premium use cases matching their growing automation usage"
+      ],
+      "follow_ups_carried_forward": [
+        "Send premium automation options (committed 2026-04-22)",
+        "Follow up on customer's question about premium automation feature limits (2026-04-24 ticket)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.92
+  },
+  {
+    "checkin_id": "C006",
+    "account_id": "A010",
+    "meeting_brief": {
+      "goals": [
+        "Understand and resolve drop in reporting/dashboard usage",
+        "Rebuild trust in export data accuracy"
+      ],
+      "risks": [
+        "Health declining (63->58) with usage down across two departments for three consecutive weeks (104->87 active)",
+        "6 tickets in 30 days indicates rising friction; data trust issue could deepen disengagement if unresolved",
+        "Renewal is ~2 months out (2026-07-02) \u2014 not immediate, but declining trend warrants proactive attention"
+      ],
+      "talking_points": [
+        "Report findings from the data freshness investigation committed on 2026-04-24",
+        "Directly address power user's request to interpret the usage dashboard drop (2026-04-28 ticket)",
+        "Clarify root cause of reporting module usage decline and present remediation steps",
+        "Confirm whether export data trust issue is resolved or still open; set expectations if not"
+      ],
+      "follow_ups_carried_forward": [
+        "Investigate data freshness issue affecting report exports (committed 2026-04-24)",
+        "Provide explanation/resolution for confirmed usage drop in reporting module (2026-04-28 ticket)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.84
+  },
+  {
+    "checkin_id": "C007",
+    "account_id": "A017",
+    "meeting_brief": {
+      "goals": [
+        "Rebuild use case and reactivate team usage",
+        "Identify a new platform champion/sponsor"
+      ],
+      "risks": [
+        "High churn risk: renewal 2026-07-22 in ~11 weeks with health dropped 64->46, NPS 2, and usage declining three straight weeks (21->17->16 active users)",
+        "No identified champion or stakeholder owner since 2026-04-09 \u2014 reset plan has no accountable sponsor",
+        "Negative sentiment on open High-priority ticket; team reportedly stopped using platform entirely"
+      ],
+      "talking_points": [
+        "Acknowledge the reset request and negative experience directly; confirm this meeting is the promised follow-up to the 2026-04-27 ticket",
+        "Press for a named sponsor/champion \u2014 this was the unresolved blocker from the 2026-04-09 call and remains unresolved",
+        "Present a concrete reactivation/reset plan (re-onboarding, use case refresh) rather than reopening discovery",
+        "Discuss renewal timeline (2026-07-22) transparently given the health decline \u2014 assess realistic path to save vs. risk of non-renewal",
+        "Set a hard deadline for sponsor identification before next touchpoint"
+      ],
+      "follow_ups_carried_forward": [
+        "Identify new sponsor/champion (committed 2026-04-09, still open)",
+        "Propose and deliver a reset plan for platform use (committed 2026-04-09, still open)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.74
+  },
+  {
+    "checkin_id": "C008",
+    "account_id": "A015",
+    "meeting_brief": {
+      "goals": [
+        "Confirm integrations roadmap and dependency timeline for next rollout"
+      ],
+      "risks": [
+        "Roadmap dependency could stall the account's rollout plans; low urgency now but strategic account with high expansion signal \u2014 delay risk if product timeline slips"
+      ],
+      "talking_points": [
+        "Deliver update on the roadmap escalation to product (committed 2026-04-25) \u2014 confirm whether an ETA has been secured",
+        "If no product answer yet, be transparent and set a concrete follow-up date rather than leaving open-ended",
+        "Reinforce strategic relationship value given strong usage (267 active/117 power, flat but healthy) and high expansion signal",
+        "Explore expansion opportunity now that health has ticked up 77->79, given customer's high expansion signal"
+      ],
+      "follow_ups_carried_forward": [
+        "Escalate integration roadmap question to product (committed 2026-04-25, needs status update this meeting)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.83
+  },
+  {
+    "checkin_id": "C009",
+    "account_id": "A012",
+    "meeting_brief": {
+      "goals": [
+        "Reduce admin confusion around permissions",
+        "Enable admins on advanced permissions model"
+      ],
+      "risks": [
+        "Low risk overall \u2014 usage remains strong (261 active/118 power, flat) and issue is enablement-related, not a platform defect or outage"
+      ],
+      "talking_points": [
+        "Confirm delivery/receipt of the permissions guide committed on 2026-04-23",
+        "Walk through advanced permissions how-to questions live to close out the ticket backlog (8 tickets in 30 days, all low severity)",
+        "Offer a short admin training session or office hours to preempt further tickets",
+        "Note NPS is low (4) despite strong usage \u2014 probe if permissions friction is driving dissatisfaction beyond just tickets"
+      ],
+      "follow_ups_carried_forward": [
+        "Provide permissions guide (committed 2026-04-23) \u2014 confirm delivered and understood"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "checkin_id": "C010",
+    "account_id": "A018",
+    "meeting_brief": {
+      "goals": [
+        "Assess and design multi-team rollout",
+        "Establish governance plan for expansion"
+      ],
+      "risks": [
+        "Minimal risk \u2014 health strong and improving (79->86), usage growing, NPS 9, no open tickets; primary risk is losing momentum if governance plan isn't finalized promptly"
+      ],
+      "talking_points": [
+        "Present the phased rollout approach drafted per the 2026-04-26 commitment",
+        "Review governance plan details to address the blocker identified last call",
+        "Confirm platform team's expansion appetite and timeline for multi-team adoption",
+        "Discuss usage growth trend (244->290 active, 136->162 power) as validation for expansion investment",
+        "Identify next steps/owners for rollout execution and set milestone check-in"
+      ],
+      "follow_ups_carried_forward": [
+        "Draft phased rollout approach (committed 2026-04-26) \u2014 present at this meeting"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.88
+  },
+  {
+    "checkin_id": "C011",
+    "account_id": "A001",
+    "meeting_brief": {
+      "goals": [
+        "Restore reporting module adoption",
+        "Resolve dashboard export data issue"
+      ],
+      "risks": [
+        "At-risk renewal (2026-07-15, ~9 weeks out) with health declining 81->72 and usage dropping steadily (106->97->82 active users) alongside unresolved reporting complaint",
+        "Customer sentiment logged as frustrated on 2026-04-24 ticket \u2014 still open as of this meeting"
+      ],
+      "talking_points": [
+        "Lead with status update on the dashboard export data investigation (committed 2026-04-21) \u2014 customer is frustrated and this is now a two-touch open issue",
+        "Provide clear root cause or timeline if investigation is incomplete; avoid another meeting without concrete resolution",
+        "Address broader adoption decline in reporting module \u2014 quantify the drop and propose a recovery plan",
+        "Given proximity to renewal and declining health, assess overall renewal risk and consider proactive value/QBR conversation",
+        "Confirm no other blockers before renewal conversations begin"
+      ],
+      "follow_ups_carried_forward": [
+        "Investigate reporting/dashboard export data issue (committed 2026-04-21, still unresolved and now escalated in sentiment)"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.72
+  },
+  {
+    "checkin_id": "C012",
+    "account_id": "A002",
+    "meeting_brief": {
+      "goals": [
+        "Stabilize integration data sync",
+        "Resolve repeated sync failures"
+      ],
+      "risks": [
+        "High risk: renewal in ~7 weeks (2026-06-30) with health dropping 69->61, NPS 4, and unresolved High-priority technical issue (3 sync failures in one week) with no root cause identified",
+        "Prior escalation (logs, 2026-04-18) has not led to resolution \u2014 repeated failures suggest fix is not landing, risking further trust erosion"
+      ],
+      "talking_points": [
+        "Open with direct status on integration log escalation (committed 2026-04-18) \u2014 customer needs root cause, not just acknowledgment",
+        "Address the three sync failures this week explicitly; if root cause still unknown, involve engineering/technical escalation before this call or bring an engineer to the meeting",
+        "Set a concrete resolution timeline given renewal is only ~7 weeks away \u2014 this is now a renewal risk, not just a technical ticket",
+        "Confirm customer's tolerance/urgency given 'concerned' sentiment logged 2026-04-29",
+        "Discuss compensating actions (credits, dedicated support) if fix timeline is not immediate"
+      ],
+      "follow_ups_carried_forward": [
+        "Escalate integration logs for root cause analysis (committed 2026-04-18) \u2014 still unresolved, now recurring issue"
+      ]
+    },
+    "needs_human_review": true,
+    "confidence": 0.7
+  }
+]

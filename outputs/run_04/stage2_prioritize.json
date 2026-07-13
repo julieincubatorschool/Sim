@@ -1,0 +1,81 @@
+{
+  "ranked": [
+    {
+      "account_id": "A005",
+      "priority_score": 0.97,
+      "reason": "Renewal in 34 days ($175k) with declining health (76\u219267), usage down 15%, and an executive sponsor explicitly requesting a usage/ROI review by end of week \u2014 a specific, time-boxed deliverable that must be produced immediately or the renewal is at risk."
+    },
+    {
+      "account_id": "A014",
+      "priority_score": 0.96,
+      "reason": "Renewal in 22 days ($83k) \u2014 the most imminent renewal in the batch \u2014 with health collapse (71\u219252), NPS 3, and an unresolved mobile onboarding bug since 2026-04-16 directly harming field-team adoption; needs an urgent bug-fix commitment and renewal conversation now."
+    },
+    {
+      "account_id": "A008",
+      "priority_score": 0.95,
+      "reason": "Largest contract in batch ($240k) with severe health collapse (66\u219248), NPS 2, highest ticket volume (9/30d), and a month-old unresolved SSO blocker stalling rollout; renewal in 45 days makes this a top escalation priority."
+    },
+    {
+      "account_id": "A002",
+      "priority_score": 0.9,
+      "reason": "$128k enterprise account, NPS 4, renewal in 63 days; integration sync failures unresolved since 2026-04-18 (blocker escalation) are eroding confidence despite flat usage masking the friction."
+    },
+    {
+      "account_id": "A012",
+      "priority_score": 0.75,
+      "reason": "$190k enterprise account with highest sustained ticket load (8/30d) and NPS 4 despite slight health uptick; unresolved permission-model blocker since 2026-04-23 risks renewal in 98 days if friction continues."
+    },
+    {
+      "account_id": "A004",
+      "priority_score": 0.72,
+      "reason": "Most severe usage collapse in the batch (-40% active, -60% power users) driven by champion departure; low ACV ($18k) but renewal in 116 days is genuinely in jeopardy without fast onboarding of the new admin and champion identification."
+    },
+    {
+      "account_id": "A001",
+      "priority_score": 0.68,
+      "reason": "$42k account, health dropped 81\u219272 in 2 weeks, reporting adoption collapsed with dashboard export blocker unresolved since 2026-04-21; renewal in 12 weeks gives runway but the trend and NPS 6 warrant prompt fix and check-in."
+    },
+    {
+      "account_id": "A017",
+      "priority_score": 0.55,
+      "reason": "Severe relative decline (power users -57%) and NPS 2, but only $16k ACV and no champion; reactivation blocker since 2026-04-09 \u2014 worth a lightweight reactivation attempt but not a top-tier resource priority given renewal is 85 days out and value at stake is low."
+    },
+    {
+      "account_id": "A010",
+      "priority_score": 0.5,
+      "reason": "$74k account with moderate decline (63\u219258) and same reporting/export data-freshness blocker pattern seen in A001; renewal in 65 days \u2014 bundle fix with A001 for efficiency."
+    },
+    {
+      "account_id": "A006",
+      "priority_score": 0.3,
+      "reason": "Healthy and growing ($65k, +27% active users) with a clear expansion opportunity blocked only by budget approval; send premium automation options proactively, low risk."
+    },
+    {
+      "account_id": "A015",
+      "priority_score": 0.28,
+      "reason": "Stable $300k account, but integrations roadmap concern is a strategic dependency blocker; renewal distant (2026-11-01) \u2014 schedule a roadmap alignment conversation to protect the expansion opportunity, not urgent."
+    },
+    {
+      "account_id": "A018",
+      "priority_score": 0.25,
+      "reason": "Strong health and growth trajectory ($260k); governance plan blocker is unresolved but low urgency given distant renewal (2026-10-30) \u2014 address to unlock multi-team expansion."
+    },
+    {
+      "account_id": "A003",
+      "priority_score": 0.15,
+      "reason": "Excellent health and growth ($210k); only action needed is resolving best-practice config blocker for analytics rollout to capture expansion, no urgency."
+    },
+    {
+      "account_id": "A011",
+      "priority_score": 0.12,
+      "reason": "Healthy, growing account with clean expansion signal (legal ops workflows); no blockers reported, renewal distant \u2014 low-touch nurture."
+    }
+  ],
+  "portfolio_patterns": [
+    "Reporting/dashboard data-freshness blocker appears in both A001 and A010, both causing reporting-module adoption decline \u2014 likely a shared product defect; recommend engineering triage a single root-cause ticket covering both accounts.",
+    "Unresolved integration/technical blockers (SSO for A008, integration sync for A002, mobile onboarding bug for A014) are driving high-severity health collapses in three of the four highest-priority accounts \u2014 suggests a broader pattern of support/engineering backlog on integration-adjacent features directly threatening near-term renewals worth $446k combined.",
+    "Several high-ACV accounts (A003, A015, A018, A006, A011) show strong health and matched expansion opportunities gated by a single identifiable blocker (config best-practices, governance plan, budget approval, integrations roadmap) \u2014 a lightweight 'unblock-to-expand' motion could be systematized across these low-risk/high-expansion accounts.",
+    "Four accounts (A001, A002, A008, A010) show the same failure mode: rapid 2-week health decline concentrated in specific modules (reporting, integrations, SSO) rather than platform-wide disengagement, indicating targeted feature reliability issues rather than general dissatisfaction \u2014 worth a cross-account product reliability review."
+  ],
+  "confidence": 0.85
+}

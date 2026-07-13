@@ -1,0 +1,28 @@
+{
+  "segment": "Unresolved product blockers driving adoption collapse in pre-renewal accounts",
+  "accounts": [
+    "A001",
+    "A004",
+    "A005",
+    "A008",
+    "A010",
+    "A014",
+    "A017"
+  ],
+  "root_cause": "The common driver is not generic disengagement but specific, aging, unresolved product/technical blockers that are killing core-workflow adoption and eroding trust ahead of renewal. Each account has a distinct blocker stuck for 5-19+ days: A001 dashboard export (since 04-21), A005 unresolved blocker + overdue ROI summary (since 04-23), A008 SSO/implementation stall (since 04-17), A010 report data-freshness/export trust (04-24), A014 mobile onboarding bug + adoption blocker (since 04-16), A017 reactivation blocker + no owner (since 04-09), plus A004 champion-loss/ownership gap. These blockers cause the shared signature: 2-week health collapse, double-digit active-user and power-user decline, spiking tickets, and critically low NPS. Fixing the blockers and re-establishing ownership is the lever, not broad re-engagement outreach.",
+  "playbook_steps": [
+    "CSM triage each blocker into a single tracker and assign engineering owners today; drive resolution ETAs by renewal-proximity order: A014 (renews 05-20), A005 (05-28), A008 (06-12), A010 (07-02), A001 (07-15), A017 (07-22), A004 (08-20).",
+    "A008: escalate SSO/implementation stall to Technical Escalation + Solutions Eng now (9 tickets, $240k, 6 wks out) \u2014 commit a launch-unblock date within 5 business days; CSM books exec check-in.",
+    "A005: CSM delivers the overdue ROI summary within 48h and schedules the exec-sponsor usage review before 05-10 (32 days to renewal, $175k); pair with blocker fix ETA.",
+    "A014: Product/Support fix mobile onboarding bug for field team within 5 days and run a guided re-onboarding session before 05-13; mobile adoption is core to the use case and renewal is 22 days out.",
+    "A004: CSM runs stakeholder mapping to identify/confirm new admin, deliver a fresh onboarding plan within 1 week to replace departed champion; re-establish power-user base.",
+    "A001: unblock dashboard export and re-onboard reporting power users (-38%) with a targeted enablement session within 2 weeks; confirm NPS follow-up with detractor.",
+    "A010: Support/Data team resolve report data-freshness/export trust issue and communicate root cause to the two affected departments within 2 weeks.",
+    "A017: CSM identifies a stakeholder owner and clears the 19-day-old reactivation blocker; if no owner confirmed within 2 weeks, route to renewals for right-size/managed-exit decision (low $16k ACV).",
+    "For every account: CSM sends a human-approved 'blocker acknowledged + fix ETA + next step' message within 48h and logs a renewal-risk note; no customer message goes out without approval."
+  ],
+  "success_metric": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+  "measurement_plan": "Baseline per account = pre-decline health (A001 81, A004 73, A005 76, A008 66, A010 63, A014 71, A017 64) and current active/power-user counts. Track weekly over the 15-week window to 2026-08-20: (1) blocker resolution date vs. renewal date, (2) health recovery toward baseline, (3) active-user and power-user rebound vs. current trough, (4) ticket volume decline and NPS movement. Success = blocker closed and health within 5 points of baseline before renewal; report per-account and segment roll-up; treat any account still declining 2 weeks pre-renewal as a hard escalation.",
+  "needs_human_review": true,
+  "confidence": 0.79
+}

@@ -1,0 +1,921 @@
+{
+  "A001": {
+    "account_id": "A001",
+    "account_name": "Acme Retail",
+    "segment": "Mid-Market",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-07-15",
+    "notes": "At-risk renewal; adoption drop in reporting module",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-21",
+        "text": "Reporting workflow review. Goal: Restore reporting adoption. Blocker: Missing dashboard exports. Follow-up: Investigate reporting data issue.",
+        "open_follow_up": "Investigate reporting data issue"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-24",
+        "text": "[Medium] Customer asks why dashboard exports are missing recent data (sentiment: frustrated). Reporting adoption already declining.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Customer asks why dashboard exports are missing recent data",
+        "resolution": "[scheduled] Assign to CSM Taylor Chen. At-risk renewal (health 81\u219272, adoption dropping). Within 48h: (1) Investigate reporting data export freshness (tie to prior 2026-04-21 blocker). (2) Schedule 45-min review of dashboard workflow + export issue. (3) Confirm if this is data sync issue or UI bug. (4) Propose fix or workaround and timeline. Target resolution: 2026-05-07. Monitor closely for renewal health.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Customer asks why dashboard exports are missing recent data",
+        "resolution": "[escalate] ESCALATE to Product & Engineering (data freshness issue). CSM Taylor Chen to coordinate: (1) reproduce dashboard export data lag with customer; (2) confirm if issue is known and ETA for fix; (3) if fix unavailable in short term, provide workaround (manual export or temporary reporting alternative); (4) schedule customer call within 48 hours to communicate plan and rebuild confidence. Reporting adoption is already declining (at-risk renewal signal). Owner: Taylor Chen + Product Lead. Timing: Investigation + customer call by 2026-05-07.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Customer asks why dashboard exports are missing recent data",
+        "resolution": "[scheduled] CSM Taylor Chen to investigate reporting data freshness issue + dashboard export functionality within 3 business days. If data quality confirmed, escalate to Product. Schedule 30-min call with customer by 2026-05-15 to confirm resolution and rebuild reporting adoption confidence.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Customer asks why dashboard exports are missing recent data",
+        "resolution": "[escalate] ESCALATE to Product + Taylor Chen (CSM). Dashboard export data lag is blocking reporting adoption at an already at-risk account (health 81\u219272, renewal 2026-07-15, 70 days). Confirm: (1) root cause of missing recent data in exports, (2) fix timeline, (3) workaround for customer. Taylor to call customer within 24h (acknowledge frustration, set expectations, offer interim solution). Prior work (2026-04-21) identified 'missing dashboard exports' blocker; escalation overdue.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Customer asks why dashboard exports are missing recent data",
+        "resolution": "[scheduled] CSM Taylor Chen to own follow-up (renewed from prior 2026-04-24 blocker). Schedule technical review call within 2 business days. Actions: (1) Investigate dashboard export data freshness issue (data lag/sync problem); (2) If technical, escalate to engineering; if configuration, provide immediate fix; (3) Review reporting adoption drop (what changed? workflows interrupted?); (4) Develop adoption recovery plan (e.g., re-training, dashboard re-design); (5) Set 14-day check-in to confirm export reliability + usage recovery. Owner: Taylor Chen + support engineer as needed. Timing: Technical diagnosis within 2 days; adoption plan + 14-day follow-up scheduled.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A002": {
+    "account_id": "A002",
+    "account_name": "BrightPath Logistics",
+    "segment": "Enterprise",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-06-30",
+    "notes": "Multiple unresolved integrations tickets",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-18",
+        "text": "Integration stability call. Goal: Stabilize data sync. Blocker: Repeated sync failures. Follow-up: Escalate integration logs.",
+        "open_follow_up": "Escalate integration logs"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-29",
+        "text": "[High] Customer asks why integration sync has failed three times this week (sentiment: concerned). Frontline team has logs but no root cause yet.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Customer asks why integration sync has failed three times this week",
+        "resolution": "[escalate] Escalate integration sync logs to Engineering/Integrations team for root-cause analysis (target: initial findings within 48 hours); CSM Taylor Chen to send customer an interim update today acknowledging the third failure and confirming escalation path.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:36+00:00"
+      },
+      {
+        "issue": "Customer asks why integration sync has failed three times this week",
+        "resolution": "[escalate] Escalate integration sync failures to Engineering/Integrations specialist team for root-cause analysis (target: 72hrs); CSM Taylor Chen to send customer status update today confirming escalation and timeline, with daily updates until resolved.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:32+00:00"
+      },
+      {
+        "issue": "Customer asks why integration sync has failed three times this week",
+        "resolution": "[escalate] Escalate integration logs to Integrations Engineering team for root-cause analysis (target: initial diagnosis within 48 hours); CSM Taylor Chen to send customer an interim status update today and schedule a follow-up call once root cause is identified.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:42+00:00"
+      },
+      {
+        "issue": "Customer asks why integration sync has failed three times this week",
+        "resolution": "[scheduled] CSM Taylor Chen to escalate integration logs to Integrations Engineering for root-cause analysis (target: initial findings within 3 business days); schedule customer update call by 2026-05-06 to share findings/timeline and prevent further sync failures.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:47:03+00:00"
+      },
+      {
+        "issue": "Customer asks why integration sync has failed three times this week",
+        "resolution": "[escalate] Escalate integration sync failure logs to Integrations Engineering team for root-cause analysis (target: initial findings within 48 hours); CSM Taylor Chen to update customer by EOD tomorrow with escalation status and interim workaround if available.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:35+00:00"
+      }
+    ]
+  },
+  "A003": {
+    "account_id": "A003",
+    "account_name": "Cobalt Health",
+    "segment": "Enterprise",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-12-01",
+    "notes": "Expansion interest from analytics team",
+    "history": [
+      {
+        "type": "ticket",
+        "date": "2026-04-23",
+        "text": "[Low] Analytics team asks for best-practice setup for new department (sentiment: positive). Expansion opportunity.",
+        "status": "new"
+      },
+      {
+        "type": "call_note",
+        "date": "2026-04-25",
+        "text": "Expansion discussion. Goal: Roll platform out to analytics team. Blocker: Need best-practice configuration. Follow-up: Share rollout plan.",
+        "open_follow_up": "Share rollout plan"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Analytics team asks for best-practice setup for new department",
+        "resolution": "[immediate] Assign to CSM Morgan Lee. High-value expansion (health 85\u219288, NPS 9, expansion signal high). Within 48h: Send best-practice configuration guide for analytics team rollout (reuse prior 2026-04-25 rollout plan deliverable). Schedule 30-min setup call within 5 days to confirm department structure and handoff. Position as strategic enablement to maximize adoption and expansion ARR.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "Analytics team asks for best-practice setup for new department",
+        "resolution": "[immediate] CSM Morgan Lee to send rollout plan for analytics team. Action: Email customer best-practice setup guide for new department deployment (config checklist + user onboarding sequence + governance recommendations). Include: (1) phased rollout timeline; (2) analytics team quick-start; (3) offer 1-hour implementation session. Owner: Morgan Lee. Timing: Send today; schedule implementation session within 5 business days to capture expansion ARR momentum.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "Analytics team asks for best-practice setup for new department",
+        "resolution": "[immediate] CSM Morgan Lee to send analytics-team rollout plan + best-practice configuration guide within 24h (reference prior expansion discussion). Offer 1-hour configuration workshop within 2 weeks to accelerate analytics onboarding.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "Analytics team asks for best-practice setup for new department",
+        "resolution": "[immediate] Morgan Lee (CSM) to send best-practice rollout plan (reuse 2026-04-25 expansion discussion prep) + schedule 45min setup session with analytics team within 5 days (target: 2026-05-05). High-health, high-NPS account (85\u219288, NPS 9); expansion opportunity ready to convert. Plan should include configuration templates, training outline, and success milestones.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "Analytics team asks for best-practice setup for new department",
+        "resolution": "[immediate] CSM Morgan Lee to respond same-day with: (1) Best-practice configuration guide for multi-department analytics rollout (templates, permission model, dashboard setup); (2) Case study or example from similar customer if available; (3) Offer 30-min implementation-planning call to map analytics team's specific workflows (next week). Excellent health (85\u219288, NPS 9) + high expansion signal + positive sentiment = ready to upsell. Owner: Morgan Lee. Timing: Response and rollout guide today; planning call booked for next week.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      }
+    ]
+  },
+  "A004": {
+    "account_id": "A004",
+    "account_name": "DeltaEd Services",
+    "segment": "SMB",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-08-20",
+    "notes": "Champion left company; low login frequency",
+    "history": [
+      {
+        "type": "ticket",
+        "date": "2026-04-26",
+        "text": "[Medium] New admin asks for onboarding materials after former champion left (sentiment: neutral). Ownership transition risk.",
+        "status": "new"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "New admin asks for onboarding materials after former champion left",
+        "resolution": "[scheduled] Assign to CSM Riley Patel. Priority: champion transition risk (health 73\u219254, renewal not imminent but declining). Within 48h: (1) Send new admin comprehensive onboarding kit + 1h guided walkthrough. (2) Schedule quarterly check-in to rebuild engagement. (3) Map department workflow to platform. Target: stabilize login frequency and health by 2026-06-01.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "New admin asks for onboarding materials after former champion left",
+        "resolution": "[scheduled] CSM Riley Patel to execute ownership-transition playbook. Action: (1) Schedule 60-min onboarding call with new admin within 3 business days (cover platform overview + admin role expectations + quick-win setup); (2) Share onboarding materials package (user guide, admin checklist, training video); (3) Set 14-day check-in to confirm adoption and re-engage low-login users. Monitor health score weekly. Owner: Riley Patel. Timing: Call by 2026-05-08; materials today; check-in by 2026-05-22.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "New admin asks for onboarding materials after former champion left",
+        "resolution": "[scheduled] CSM Riley Patel to deliver onboarding materials + 1:1 enablement session with new admin within 5 business days. Confirm ownership and assign admin as primary contact. Schedule health check 2 weeks post-onboarding to assess adoption recovery. Follow-up by 2026-05-20.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "New admin asks for onboarding materials after former champion left",
+        "resolution": "[scheduled] Riley Patel (CSM) to call DeltaEd new admin within 48h (2026-05-02) to map onboarding needs and confirm adoption goals post-champion transition. Deliver: onboarding package (role-based), quick-start for new admin, login/usage targets. Frame as ownership stability conversation. Schedule 60-day check-in (mid-June) to monitor health recovery. This is ownership transition stabilization, not urgent but material for churn risk (health 73\u219254).",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "New admin asks for onboarding materials after former champion left",
+        "resolution": "[scheduled] CSM Riley Patel to schedule transition enablement session within 5 business days. Owner transition + declining health (73\u219254) + low login frequency signal churn risk. Actions: (1) Onboarding call with new admin + existing users (if any); (2) Deliver tailored onboarding plan (SMB-focused, task-based); (3) Identify if new admin is sole decision-maker or if former champion's network has influence; (4) Set 30-day check-in to confirm adoption and usage stabilization. Owner: Riley Patel (CSM). Timing: Transition call within 5 days; 30-day health check scheduled.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A005": {
+    "account_id": "A005",
+    "account_name": "Evergreen Finance",
+    "segment": "Enterprise",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-05-28",
+    "notes": "Renewal soon; exec sponsor requested usage review",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-23",
+        "text": "Renewal check-in. Goal: Demonstrate measurable usage value. Blocker: Sponsor wants concise ROI summary. Follow-up: Prepare renewal value snapshot.",
+        "open_follow_up": "Prepare renewal value snapshot"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-26",
+        "text": "[High] Executive sponsor requests renewal usage summary by Friday (sentiment: concerned). Renewal in less than 45 days.",
+        "status": "new"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Executive sponsor requests renewal usage summary by Friday",
+        "resolution": "[scheduled] CSM Morgan Lee to finalize and deliver renewal usage/ROI summary to executive sponsor by Friday (2026-05-01) per prior commitment; include declining usage trend context and proactive retention talking points ahead of 2026-05-28 renewal.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:36+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Executive sponsor requests renewal usage summary by Friday",
+        "resolution": "[scheduled] CSM Morgan Lee to prepare and deliver renewal usage/ROI summary to exec sponsor by Friday per prior commitment (2026-04-23 follow-up); coordinate with Data/Analytics for usage pull by Wednesday to allow review time before send.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:32+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Executive sponsor requests renewal usage summary by Friday",
+        "resolution": "[scheduled] CSM Morgan Lee to compile and deliver renewal usage/ROI summary to executive sponsor by Friday as requested, building on the value snapshot already in progress from 2026-04-23 follow-up; internal review with CS leadership before sending given renewal within 45 days.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:42+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Executive sponsor requests renewal usage summary by Friday",
+        "resolution": "[scheduled] CSM Morgan Lee to finalize and send the renewal value/usage snapshot to the exec sponsor by this Friday, per the 2026-04-23 commitment; include usage trend context, ROI highlights, and address declining usage directly ahead of the 2026-05-28 renewal.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:47:03+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Executive sponsor requests renewal usage summary by Friday",
+        "resolution": "[scheduled] CSM Morgan Lee to finalize and send renewal usage/ROI summary to exec sponsor by Friday as committed; schedule renewal strategy review internally before end of week given $175K renewal on 2026-05-28 (<45 days).",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:35+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A006": {
+    "account_id": "A006",
+    "account_name": "Futura Robotics",
+    "segment": "Mid-Market",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-09-30",
+    "notes": "Strong adoption; potential premium-feature expansion",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-22",
+        "text": "Automation review. Goal: Assess premium automation use case. Blocker: Budget approval needed. Follow-up: Send premium automation options.",
+        "open_follow_up": "Send premium automation options"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-24",
+        "text": "[Low] Customer asks about premium automation feature limits (sentiment: positive). Expansion signal.",
+        "status": "new"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Customer asks about premium automation feature limits",
+        "resolution": "[immediate] Assign to CSM Riley Patel. Expansion opportunity (health 77\u219282, NPS 8, expansion signal high, low ticket volume). Within 48h: Send premium automation feature limits documentation + pricing/add-on options. Schedule brief 20-min call (next week) to discuss budget approval and rollout plan. Positive sentiment\u2014move fast to close expansion.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "Customer asks about premium automation feature limits",
+        "resolution": "[immediate] CSM Riley Patel to send premium automation options summary. Action: Email customer link to premium tier feature matrix + pricing. Include: (1) automation feature limits by tier; (2) use-case fit analysis; (3) ROI calculation example; (4) offer 20-min consultation to align budget & rollout plan. Owner: Riley Patel. Timing: Send today; follow up within 5 business days to gauge interest and schedule budget discussion if needed.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "Customer asks about premium automation feature limits",
+        "resolution": "[immediate] CSM Riley Patel to send premium automation feature options + pricing summary within 24h (reference prior automation review). Schedule 30-min feature walkthrough + budget discussion within 1 week if customer requests.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "Customer asks about premium automation feature limits",
+        "resolution": "[immediate] Riley Patel (CSM) to send premium automation options + feature limits documentation within 24h (reuse 2026-04-22 expansion review prep). Schedule 30min walkthrough of premium tier features, pricing, and use cases for end of week (2026-05-03). Positive sentiment + expansion signal: frame as upgrade conversation. Track interest for expansion pipeline.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "Customer asks about premium automation feature limits",
+        "resolution": "[immediate] CSM Riley Patel to respond same-day with: (1) Premium automation feature limits documentation + comparison to their current plan; (2) Use-case assessment: ask 2\u20133 qualifying questions about their automation goals; (3) If expansion opportunity clear, schedule 20-min expansion discovery call (next week) to build SOW. Positive sentiment + high expansion signal = sales-ready lead. Owner: Riley Patel. Timing: Response today; discovery call booked for next week if customer signals interest.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      }
+    ]
+  },
+  "A007": {
+    "account_id": "A007",
+    "account_name": "GreenLeaf Foods",
+    "segment": "SMB",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-11-15",
+    "notes": "Stable account; no recent risks",
+    "history": [],
+    "resolutions": []
+  },
+  "A008": {
+    "account_id": "A008",
+    "account_name": "Harbor Insurance",
+    "segment": "Enterprise",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-06-12",
+    "notes": "High-value account with severe implementation blockers",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-17",
+        "text": "Implementation progress review. Goal: Resolve SSO and complete rollout. Blocker: SSO blockers delaying launch. Follow-up: CSM to coordinate technical escalation.",
+        "open_follow_up": "CSM to coordinate technical escalation"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-30",
+        "text": "[High] Executive sponsor says implementation is blocked by SSO failures (sentiment: frustrated). Support confirmed recurring SSO error for admin users.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Executive sponsor says implementation is blocked by SSO failures",
+        "resolution": "[escalate] Escalate to Technical Support Tier 2/Engineering for SSO root-cause fix (P1) today; CSM Morgan Lee to loop in Support leadership and set up joint call with executive sponsor within 24 hours to communicate remediation plan given $240K renewal in <45 days and NPS 2.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:36+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Executive sponsor says implementation is blocked by SSO failures",
+        "resolution": "[escalate] Escalate to Engineering/SSO specialist team for priority root-cause fix (target: 48hrs); CSM Morgan Lee to loop in exec sponsor with escalation status update and interim workaround (manual admin provisioning) by tomorrow EOD. Loop in renewal/AM leadership given $240K contract renews 2026-06-12.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:32+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Executive sponsor says implementation is blocked by SSO failures",
+        "resolution": "[escalate] Escalate to Technical Escalations/SSO specialist team (Engineering on-call) with priority-1 flag; CSM Morgan Lee to loop in executive sponsor within 24 hours with a written remediation timeline. Given renewal in <45 days ($240K Enterprise), also escalate internally to Renewal Risk review with CS leadership by end of week.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:42+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Executive sponsor says implementation is blocked by SSO failures",
+        "resolution": "[escalate] Escalate to Technical Escalation team (SSO/auth specialist queue) for priority fix on recurring admin SSO error, ticket flagged Sev1 given exec sponsor frustration and $240K renewal in <45 days; CSM Morgan Lee to join escalation call within 24 hours and personally update exec sponsor by EOD tomorrow with root cause ETA and interim workaround (e.g., temporary admin access bypass) while permanent fix is built.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:47:03+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Executive sponsor says implementation is blocked by SSO failures",
+        "resolution": "[escalate] Escalate to Technical Escalation team (SSO/Auth specialist queue) for emergency root-cause fix on recurring admin SSO error; CSM Morgan Lee to notify exec sponsor within 4 hours with escalation ticket number and target resolution ETA; Morgan to join daily standup with engineering until resolved given $240K renewal in <45 days.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:35+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A009": {
+    "account_id": "A009",
+    "account_name": "Indigo Studios",
+    "segment": "SMB",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-10-02",
+    "notes": "Small account; routine support needs",
+    "history": [],
+    "resolutions": []
+  },
+  "A010": {
+    "account_id": "A010",
+    "account_name": "Juniper Manufacturing",
+    "segment": "Mid-Market",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-07-02",
+    "notes": "Tickets increasing; usage declining in two departments",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-24",
+        "text": "Usage dashboard review. Goal: Understand drop in reporting usage. Blocker: Report exports not trusted. Follow-up: Investigate data freshness issue.",
+        "open_follow_up": "Investigate data freshness issue"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-28",
+        "text": "[Medium] Power user wants help interpreting usage dashboard drop (sentiment: neutral). Usage drop confirmed in reporting module.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Power user wants help interpreting usage dashboard drop",
+        "resolution": "[scheduled] Assign to CSM Taylor Chen. Follow-up within 48h: (1) Investigate data freshness in reporting module exports (tie to prior 2026-04-24 blocker). (2) Schedule 30-min enablement call with power user to review dashboard interpretation and data trust issue. (3) Document findings and send summary. Target resolution: 2026-05-07.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Power user wants help interpreting usage dashboard drop",
+        "resolution": "[scheduled] CSM Taylor Chen to own follow-up investigation (prior blocker: data freshness issue). Action: (1) Pull reporting module logs to confirm if dashboard drop is UI cache, export timing, or data sync lag; (2) validate report export freshness vs. live data; (3) schedule 30-min technical review with power user on 2026-05-06 to present findings and revalidate dashboard. If data freshness issue confirmed, escalate to Engineering. Owner: Taylor Chen. Timing: Investigation by 2026-05-05; customer call 2026-05-06.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Power user wants help interpreting usage dashboard drop",
+        "resolution": "[scheduled] CSM Taylor Chen to investigate data freshness issue in reporting module within 3 business days. Schedule call with power user to review dashboard exports and confirm whether data is stale or exported correctly. If confirmed data quality issue, escalate to Product. Follow-up by 2026-05-15.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Power user wants help interpreting usage dashboard drop",
+        "resolution": "[scheduled] Taylor Chen (CSM) to schedule 1:1 with power user (target: 2026-05-02, 3 days) to diagnose reporting module usage drop. Bring: (1) data freshness audit from 2026-04-24 follow-up, (2) export validation samples, (3) corrected dataset if available. Document root cause (data trust vs. process change) and recommend remediation. Resolve or escalate to Product if data quality issue confirmed. Track to next health check.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Power user wants help interpreting usage dashboard drop",
+        "resolution": "[scheduled] CSM Taylor Chen to own follow-up. Schedule 30-min power-user call (within 3 business days) to: (1) Walk through usage drop in reporting module (confirm data freshness/calculation integrity); (2) Review prior blocker (report exports trust issue from 2026-04-24) and confirm whether it has been resolved; (3) If unresolved, escalate data-quality concern to product; (4) Provide dashboard interpretation training + export validation guide. Document findings and next steps. Owner: Taylor Chen (CSM). Timing: Call booked within 3 days; findings logged by end of week.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A011": {
+    "account_id": "A011",
+    "account_name": "Keystone Legal",
+    "segment": "Mid-Market",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-12-15",
+    "notes": "Legal ops team asked about advanced workflows",
+    "history": [],
+    "resolutions": []
+  },
+  "A012": {
+    "account_id": "A012",
+    "account_name": "Lumen Energy",
+    "segment": "Enterprise",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-08-05",
+    "notes": "Many tickets but usage remains strong",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-23",
+        "text": "Permissions troubleshooting. Goal: Reduce admin confusion. Blocker: Permission model unclear. Follow-up: Provide permissions guide.",
+        "open_follow_up": "Provide permissions guide"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-27",
+        "text": "[Low] Customer opened several how-to questions about advanced permissions (sentiment: neutral). No outage; mostly enablement issue.",
+        "status": "new"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Customer opened several how-to questions about advanced permissions",
+        "resolution": "[immediate] Assign to CSM Riley Patel. Send permissions guide (reuse prior 2026-04-23 deliverable) and offer 30-min Q&A call within 5 days. Link to: (1) Advanced permissions documentation. (2) Role/scope best practices. Customer sentiment neutral, no churn risk; enablement closes most tickets.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "Customer opened several how-to questions about advanced permissions",
+        "resolution": "[immediate] CSM Riley Patel to send permissions guide (prior follow-up from 2026-04-23). Action: Email customer link to permissions model doc + offer optional 30-min walkthrough on advanced role delegation. Include: (1) role hierarchy reference; (2) common delegation patterns; (3) office hours link. Owner: Riley Patel. Timing: Send today.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "Customer opened several how-to questions about advanced permissions",
+        "resolution": "[immediate] CSM Riley Patel to send customer the Permissions Configuration Guide (email + Slack) within 24h, referencing prior permissions troubleshooting notes. Offer 30-min office hours if further clarification needed. No follow-up required unless customer requests.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "Customer opened several how-to questions about advanced permissions",
+        "resolution": "[immediate] Send Lumen Energy admin link to permissions guide (prior 2026-04-23 follow-up deliverable) + record permissions deep-dive session (record for reuse). How-to is low-friction enablement; customer health stable (60\u219263). Riley Patel to send within 24h with note offering 30min permissions office hours if needed.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "Customer opened several how-to questions about advanced permissions",
+        "resolution": "[immediate] Send permissions best-practice guide + video walkthrough (reuse from prior 2026-04-23 resolution). Include: (1) Role-based access control template; (2) Common permission-model scenarios; (3) Links to in-app help + 15-min office-hours slot. No follow-up call needed unless customer requests. Owner: Support (via self-serve enablement). Timing: Send today.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      }
+    ]
+  },
+  "A013": {
+    "account_id": "A013",
+    "account_name": "Mosaic Labs",
+    "segment": "SMB",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-09-10",
+    "notes": "Very high satisfaction; candidate for advocacy",
+    "history": [],
+    "resolutions": []
+  },
+  "A014": {
+    "account_id": "A014",
+    "account_name": "Northstar Travel",
+    "segment": "Mid-Market",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-05-20",
+    "notes": "Renewal imminent; adoption issue in mobile app",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-16",
+        "text": "Mobile adoption check. Goal: Increase field-team onboarding. Blocker: Mobile onboarding friction. Follow-up: Send mobile onboarding plan.",
+        "open_follow_up": "Send mobile onboarding plan"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-28",
+        "text": "[Medium] Admin reports mobile users cannot complete onboarding steps (sentiment: negative). Bug may affect renewals; renewal is soon.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Admin reports mobile users cannot complete onboarding steps",
+        "resolution": "[escalate] ESCALATE to Product/Engineering + CSM Morgan Lee (owner). Mobile onboarding bug is blocking renewal (due 2026-05-20, <45 days). Immediate: Confirm bug reproduction and ETA for fix. CSM to schedule call with admin within 24h to confirm workaround or timeline. If no fix ETA within 48h, escalate to leadership for renewal risk mitigation.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Admin reports mobile users cannot complete onboarding steps",
+        "resolution": "[escalate] ESCALATE to Product & Engineering (urgent): Mobile onboarding bug blocks renewal pathway. CSM Morgan Lee to coordinate: (1) confirm bug reproduction and ETA for fix; (2) if fix > 7 days, prepare workaround or manual onboarding path for field team; (3) schedule customer call within 48 hours to communicate plan. Target: resolution or credible remediation by 2026-05-10 (10 days pre-renewal). Owner: Morgan Lee + Product Lead. Timing: Triage call today; customer call within 48 hours.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Admin reports mobile users cannot complete onboarding steps",
+        "resolution": "[escalate] Escalate to Product/Engineering immediately (TODAY) to confirm mobile onboarding bug status and ETA for fix. CSM Morgan Lee to communicate fix timeline to admin within 24h. If fix delayed >7 days, escalate to renewal threat protocol. This blocks field-team adoption and renewal is 2026-05-20.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Admin reports mobile users cannot complete onboarding steps",
+        "resolution": "[escalate] ESCALATE to Product + Morgan Lee (CSM). Mobile onboarding bug is blocking renewal (2026-05-20, 22 days). Confirm: (1) root cause of onboarding step failure on mobile, (2) timeline to fix or workaround, (3) customer communication plan. Morgan to schedule call with Northstar admin within 24h to confirm impact scope and set renewal expectations. Prior resolution (2026-04-28) identified same issue; escalation now urgent due to renewal proximity.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Admin reports mobile users cannot complete onboarding steps",
+        "resolution": "[escalate] ESCALATE to Product/Engineering + CSM Morgan Lee. Mobile onboarding bug is blocking renewal (due 2026-05-20, <22 days). Immediate actions: (1) Confirm bug reproduction and ETA for fix by EOD tomorrow; (2) If fix >3 days out, prepare workaround or temporary mobile suspension guidance; (3) Schedule renewal-risk call with Morgan Lee + Northstar admin within 24 hours to outline mitigation and renewal stability. Owner: Morgan Lee (CSM lead) + escalated support engineer. Timing: Engineering confirmation EOD tomorrow; renewal call within 24h.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A015": {
+    "account_id": "A015",
+    "account_name": "Orchid Telecom",
+    "segment": "Enterprise",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-11-01",
+    "notes": "Strategic account; integrations roadmap concern",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-25",
+        "text": "Roadmap alignment. Goal: Confirm integrations roadmap. Blocker: Roadmap dependency for next rollout. Follow-up: Escalate roadmap question to product.",
+        "open_follow_up": "Escalate roadmap question to product"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-25",
+        "text": "[Medium] Platform team asks for update on integration roadmap (sentiment: neutral). Strategic account; roadmap dependency.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Platform team asks for update on integration roadmap",
+        "resolution": "[escalate] ESCALATE to Product/Strategy Lead + CSM Riley Patel (owner). Strategic account ($300k, expansion signal high, health 77\u219279). Customer has roadmap dependency for next rollout. Immediate: (1) Riley to schedule roadmap alignment call with platform team within 48h. (2) Product to provide integration roadmap update/commitment. (3) Riley to communicate outcome to customer by 2026-05-07. Do not delay\u2014affects expansion and renewal confidence.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:23+00:00"
+      },
+      {
+        "issue": "Platform team asks for update on integration roadmap",
+        "resolution": "[escalate] ESCALATE to Product Leadership (roadmap question). CSM Riley Patel to coordinate: (1) route customer's integration roadmap question to Product Manager + Engineering; (2) prepare brief summary of Orchid's integration dependencies and timeline (strategic account, $300k ARR, expansion signal high); (3) schedule roadmap sync call within 5 business days to communicate planned integrations or constraints. Owner: Riley Patel (CSM lead) + Product Manager. Timing: Escalate today; roadmap sync by 2026-05-08.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:20+00:00"
+      },
+      {
+        "issue": "Platform team asks for update on integration roadmap",
+        "resolution": "[escalate] Escalate to Product/Roadmap Owner (TODAY) to confirm integration roadmap status and customer-facing timeline. CSM Riley Patel to schedule call with platform team within 3 business days to provide update and next milestone. Strategic account ($300k); roadmap dependency blocks their rollout.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:30+00:00"
+      },
+      {
+        "issue": "Platform team asks for update on integration roadmap",
+        "resolution": "[escalate] ESCALATE to Product (roadmap owner) + Riley Patel (CSM). Orchid Telecom platform team roadmap dependency must be cleared before next rollout. Schedule: (1) Product to provide integration roadmap update with delivery dates (target: 2026-05-05), (2) Riley to present to Orchid with confidence level and contingency plans by 2026-05-08. Strategic account ($300k, expansion signal high); roadmap uncertainty could delay their adoption and future expansion.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:46:50+00:00"
+      },
+      {
+        "issue": "Platform team asks for update on integration roadmap",
+        "resolution": "[escalate] ESCALATE to Product Leadership + CSM Riley Patel. Strategic enterprise account ($300k) with high expansion signal + integration roadmap dependency. Actions: (1) Product to provide integration roadmap update (scope, ETA, customer-facing timeline) within 2 business days; (2) Riley Patel to schedule alignment call with Orchid platform team within 3 days, presenting roadmap status + next-phase integration options; (3) Use call to identify expansion upsell opportunity (integrations often unlock new use cases). Owner: Product (roadmap clarity) + Riley Patel (customer engagement). Timing: Product input by EOD 2 business days; customer call within 3 days.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:23+00:00"
+      }
+    ]
+  },
+  "A016": {
+    "account_id": "A016",
+    "account_name": "Pioneer Biotech",
+    "segment": "Mid-Market",
+    "csm_owner": "Taylor Chen",
+    "renewal_date": "2026-06-18",
+    "notes": "Support volume rising but sentiment still neutral",
+    "history": [],
+    "resolutions": []
+  },
+  "A017": {
+    "account_id": "A017",
+    "account_name": "Quartz Media",
+    "segment": "SMB",
+    "csm_owner": "Morgan Lee",
+    "renewal_date": "2026-07-22",
+    "notes": "Low usage and negative sentiment; unclear stakeholder owner",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-09",
+        "text": "Reactivation call. Goal: Rebuild use case and assign owner. Blocker: No clear champion. Follow-up: Identify new sponsor and propose reset.",
+        "open_follow_up": "Identify new sponsor and propose reset"
+      },
+      {
+        "type": "ticket",
+        "date": "2026-04-27",
+        "text": "[High] Customer says team has stopped using the platform and needs a reset (sentiment: negative). No recent champion identified.",
+        "status": "open"
+      }
+    ],
+    "resolutions": [
+      {
+        "issue": "Customer says team has stopped using the platform and needs a reset",
+        "resolution": "[scheduled] CSM Morgan Lee to send outreach this week requesting a stakeholder mapping call to identify a new champion and propose a platform reset plan; schedule call by 2026-05-08 and document new sponsor in CRM.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:34:36+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:36:30+00:00"
+      },
+      {
+        "issue": "Customer says team has stopped using the platform and needs a reset",
+        "resolution": "[scheduled] CSM Morgan Lee to schedule reactivation call within 5 business days to identify new champion/sponsor and propose a platform reset plan; follow-up commitment to confirm new stakeholder owner by 2026-05-05.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:39:32+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:41:25+00:00"
+      },
+      {
+        "issue": "Customer says team has stopped using the platform and needs a reset",
+        "resolution": "[scheduled] CSM Morgan Lee to schedule a stakeholder identification call within 5 business days to find a new champion/sponsor and propose a platform reset plan; follow-up commitment to reconvene by 2026-05-12 with a revised use case.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:43:42+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:45:34+00:00"
+      },
+      {
+        "issue": "Customer says team has stopped using the platform and needs a reset",
+        "resolution": "[scheduled] CSM Morgan Lee to schedule a reactivation call within 5 business days; goal is to identify a new internal champion/sponsor and propose a platform reset plan (retraining + refreshed use case) building on the 2026-04-09 reactivation attempt that stalled from lack of ownership.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:47:03+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:49:01+00:00"
+      },
+      {
+        "issue": "Customer says team has stopped using the platform and needs a reset",
+        "resolution": "[scheduled] CSM Morgan Lee to schedule a reactivation call within 5 business days to identify a new champion/sponsor and propose a platform reset plan; follow-up commitment: deliver revised use-case proposal within 2 weeks of call.",
+        "stage": "stage3_inbound",
+        "written_at": "2026-07-13T05:50:35+00:00"
+      },
+      {
+        "issue": "declining-segment intervention",
+        "resolution": "Percentage of segment accounts with their primary blocker resolved AND health score recovered to at least pre-decline baseline before their renewal date",
+        "stage": "stage6_intervention",
+        "written_at": "2026-07-13T05:52:30+00:00"
+      }
+    ]
+  },
+  "A018": {
+    "account_id": "A018",
+    "account_name": "Redwood Cloud",
+    "segment": "Enterprise",
+    "csm_owner": "Riley Patel",
+    "renewal_date": "2026-10-30",
+    "notes": "Strong account; expansion signal from platform team",
+    "history": [
+      {
+        "type": "call_note",
+        "date": "2026-04-26",
+        "text": "Expansion exploration. Goal: Assess multi-team rollout. Blocker: Need governance plan. Follow-up: Draft phased rollout approach.",
+        "open_follow_up": "Draft phased rollout approach"
+      }
+    ],
+    "resolutions": []
+  }
+}

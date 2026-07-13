@@ -1,0 +1,28 @@
+{
+  "segment": "Unresolved-blocker churn cluster \u2014 high-value renewals with stalled technical/data blockers driving adoption collapse",
+  "accounts": [
+    "A001",
+    "A004",
+    "A005",
+    "A008",
+    "A010",
+    "A014",
+    "A017"
+  ],
+  "root_cause": "Across all seven accounts, the dominant shared driver is a specific, documented blocker that has gone unresolved past its follow-up date, and that blocker is directly suppressing usage. The blockers differ by account but the pattern is identical: A001 dashboard export data (open since 04-21) with reporting power users 40\u219225; A008 SSO implementation (escalation flagged 04-17, no resolution) with health 66\u219248; A005 renewal value snapshot never delivered (open since 04-23) with exec demanding ROI; A010 report export trust/data freshness (flagged 04-24); A014 confirmed mobile onboarding bug (04-28); A017 no stakeholder owner since reactivation 04-09; A004 champion departure leaving the new admin unsupported. In each case the open item precedes the active-user and health decline, so the decline is a serviceability/ownership failure, not disengagement theory.",
+  "playbook_steps": [
+    "TRIAGE BY RENEWAL CLOCK (CS lead, within 24h): sequence outreach A014 (renews 05-20), A005 (05-28), A008 (06-12) first as imminent + high-value.",
+    "A008 (CSM + escalate to Engineering/Support lead now): document and drive SSO blocker to resolution or dated workaround; this is highest-value ($240k), NPS 2, 9 tickets \u2014 attach the 04-17 escalation and demand a committed fix ETA.",
+    "A005 (CSM, deliver by 2026-04-30 Friday): produce the exec usage + ROI summary the sponsor requested; close the 04-23 snapshot blocker before pushing renewal.",
+    "A014 (CSM + Product/Eng): confirm mobile onboarding bug fix timeline (bug confirmed 04-28); give affected users an interim onboarding path so renewal on 05-20 is not lost to a known bug.",
+    "A001 (CSM + Support): resolve dashboard export data blocker (open since 04-21) and re-activate the 15 lapsed reporting power users with a targeted enablement session before the 07-15 renewal.",
+    "A010 (CSM + Data/Support): investigate report export trust / data-freshness concern (flagged 04-24) and confirm fix to the two affected departments.",
+    "A004 (CSM): run new-admin onboarding + identify replacement champion after champion departure; schedule a re-onboarding session given power users 10\u21924.",
+    "A017 (CSM): identify and secure a named sponsor/owner (unresolved since 04-09 reactivation); if no owner surfaces after one more attempt, mark for save-vs-manage decision given $16k value.",
+    "Draft all customer-facing messages, ROI summaries, and the A008 high-severity escalation for human approval before sending."
+  ],
+  "success_metric": "Percentage of the 7 accounts with their named blocker resolved AND active-user count recovered to within 5% of pre-decline baseline by their respective renewal dates.",
+  "measurement_plan": "Baseline = pre-decline active users and health score cited per account (e.g., A008 301 users/health 66; A005 299 users/health 76; A014 health 71). Track weekly active users, health score, blocker status (open/resolved), and ticket volume against those baselines. Primary window runs from intervention start to each renewal date (A014 05-20, A005 05-28, A008 06-12, A010 07-02, A001 07-15, A017 07-22, A004 08-20). Success = blocker closed and usage within 5% of baseline; secondary read = renewal outcome (renewed/expanded/churned) and NPS movement.",
+  "needs_human_review": true,
+  "confidence": 0.79
+}

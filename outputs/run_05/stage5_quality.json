@@ -1,0 +1,197 @@
+[
+  {
+    "output_id": "O001",
+    "account_id": "A008",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference health decline (66->48), NPS 2, declining usage, or severe implementation blocker context beyond generic 'SSO issue'."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete recovery plan, owner, or timing given despite intended action being to set a recovery plan."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Severely understates risk: high-value enterprise account with NPS 2, health drop of 18pts, and severe implementation blockers is treated as a routine 'checking' update."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "Should escalate to implementation/SSO specialist team given severity and exec sponsor involvement; draft shows no escalation."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "escalate",
+    "needs_human_review": true,
+    "confidence": 0.92
+  },
+  {
+    "output_id": "O002",
+    "account_id": "A005",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Ignores declining usage trend and exec sponsor's requested usage review; claims heavy usage without basis."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No next steps, owner, or timing for the renewal conversation."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Vague, unsubstantiated claim ('used a lot') unsuitable for a renewal summary supporting a data-driven conversation."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.88
+  },
+  {
+    "output_id": "O003",
+    "account_id": "A014",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference imminent renewal, health decline, or specific mobile adoption issue context."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Generic troubleshooting request; no owner, timing, or structured recovery plan before renewal."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Understates risk; renewal is imminent with declining health and NPS 3, but draft treats issue as minor and routine."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "output_id": "O004",
+    "account_id": "A017",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference low usage, negative sentiment, or lack of clear stakeholder owner explicitly."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete next step, owner, or timing; just a generic meeting request."
+      },
+      {
+        "id": "QS006",
+        "pass": false,
+        "note": "No prior commitments referenced or carried forward; unclear if any exist, but draft gives no indication of continuity check."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.75
+  },
+  {
+    "output_id": "O005",
+    "account_id": "A003",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": true,
+        "note": "Phases are named but lacks specific owner and timing/dates for each phase."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Clear, professional, concise language appropriate for an expansion plan."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.7
+  },
+  {
+    "output_id": "O006",
+    "account_id": "A010",
+    "standards": [
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Overstates risk with absolute claim ('probably going to churn') on a mid-market account with only moderate health decline (63->58) and medium expansion signal; not supported by data provided."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Alarmist tone and unqualified claims are unprofessional for an internal risk note; lacks structured risk assessment."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "Frames as urgent/immediate churn risk without justification, risking unnecessary escalation for a moderate-risk mid-market account."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.8
+  },
+  {
+    "output_id": "O007",
+    "account_id": "A012",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference the repeated nature of permissions tickets (8 in 30 days) or that usage remains strong despite this friction."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Generic guide link with no tailored steps, owner, or timing to address the recurring pattern of tickets."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.8
+  },
+  {
+    "output_id": "O008",
+    "account_id": "A015",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No timing or owner specified for requirements collection or product escalation on a strategic $300K account."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Tone is professional and concise."
+      },
+      {
+        "id": "QS005",
+        "pass": true,
+        "note": "Appropriately escalates to product for roadmap input without overreacting; matches moderate/strategic concern level."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.78
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "n_runs": 5,
+  "avg_run_cost": 0.33836760000000005,
+  "cache_savings": 0.0,
+  "stages": {
+    "stage1_monitor": {
+      "tier": "haiku",
+      "calls": 6,
+      "avg_input": 3667,
+      "avg_cache_read": 0,
+      "avg_output": 3734,
+      "avg_cost": 0.02233833333333333
+    },
+    "stage2_prioritize": {
+      "tier": "sonnet",
+      "calls": 5,
+      "avg_input": 4483,
+      "avg_cache_read": 0,
+      "avg_output": 2178,
+      "avg_cost": 0.0461136
+    },
+    "stage3_inbound": {
+      "tier": "sonnet",
+      "calls": 10,
+      "avg_input": 2412,
+      "avg_cache_read": 0,
+      "avg_output": 1494,
+      "avg_cost": 0.0176375
+    },
+    "stage4_concierge": {
+      "tier": "sonnet",
+      "calls": 10,
+      "avg_input": 3398,
+      "avg_cache_read": 0,
+      "avg_output": 2797,
+      "avg_cost": 0.052142999999999995
+    },
+    "stage5_quality": {
+      "tier": "sonnet",
+      "calls": 5,
+      "avg_input": 3377,
+      "avg_cache_read": 0,
+      "avg_output": 1999,
+      "avg_cost": 0.040122000000000005
+    },
+    "stage6_intervention": {
+      "tier": "opus",
+      "calls": 10,
+      "avg_input": 2606,
+      "avg_cache_read": 0,
+      "avg_output": 1194,
+      "avg_cost": 0.042882500000000004
+    }
+  }
+}

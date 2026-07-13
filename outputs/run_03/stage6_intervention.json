@@ -1,0 +1,26 @@
+{
+  "segment": "Product-blocker-driven decline entering renewal window",
+  "accounts": [
+    "A001",
+    "A004",
+    "A005",
+    "A008",
+    "A010",
+    "A014",
+    "A017"
+  ],
+  "root_cause": "Two intertwined drivers span this batch: (1) unresolved product blockers are suppressing adoption and satisfaction \u2014 dashboard/report exports (A001, A010 data-freshness trust), SSO implementation (A008), and mobile onboarding bug (A014); and (2) stakeholder/ownership vacuums are accelerating disengagement where the blocker isn't the primary issue \u2014 champion departure (A004), no clear owner/use case (A017), and unproven ROI into renewal (A005). All show sharp 14-day health drops, 12\u201340% active-user declines, power-user erosion, and NPS 2\u20136, and every account has a renewal within ~5\u201316 weeks.",
+  "playbook_steps": [
+    "IMMEDIATE (by 2026-05-01): Deliver A005 executive usage/ROI summary before the Friday sponsor deadline \u2014 CSM drafts, RevOps pulls usage data; renewal is in 34 days, this commitment is already promised and cannot slip.",
+    "IMMEDIATE (by 2026-04-30): Escalate the three hard product blockers to Product/Eng with severity and renewal dates attached \u2014 A014 mobile onboarding bug (renewal 22 days), A008 SSO (unresolved since 2026-04-17, $240k), A001 dashboard exports (unresolved since 2026-04-21); CSM opens escalation, Support Eng owns triage, request committed ETAs within 48h.",
+    "By 2026-05-02: CSM sends holding/acknowledgement note (human-approved) to A001, A008, A014 confirming the blocker is escalated with an owner and expected update date \u2014 restores trust and closes the 'status unclear' gap flagged on A008.",
+    "By 2026-05-05: Launch stakeholder-recovery motion for ownership-vacuum accounts \u2014 A004 (complete new-admin onboarding, map replacement champion), A017 (re-run use-case discovery, identify an owner), A005 (confirm sponsor + secondary contact); CSM leads, book 30-min calls.",
+    "By 2026-05-06: Open data-freshness investigation for A010 report-export trust issue (raised 2026-04-24) \u2014 CSM logs to Product with A001's export blocker for shared root-cause analysis; do not treat A010 as generic churn, it is a data-quality trust problem.",
+    "By 2026-05-08: Build renewal-sequenced save plan ranked by date/value \u2014 A014 (05-20), A005 (05-28), A008 (06-12), A010 (07-02), A001 (07-15), A017 (07-22), A004 (08-20); CS Lead assigns exec sponsor coverage for A008 ($240k) and A005 ($175k).",
+    "Weekly through renewal: CSM reviews health, active-user, and power-user trend per account in portfolio standup; re-escalate any blocker missing its committed ETA."
+  ],
+  "success_metric": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+  "measurement_plan": "Baseline = each account's current (post-decline) health score, 2-week active-user count, and power-user count as of 2026-04-28, plus current NPS. Compare weekly against baseline; primary read is health-trend reversal and active-user stabilization/recovery. Confirm blocker resolution (export, SSO, mobile, data-freshness) as a leading indicator. Terminal read at each renewal date: renewed vs. churned/downgraded, and NPS re-measured post-intervention. Segment succeeds if health reverses on 5/7 and the four near-term renewals close.",
+  "needs_human_review": true,
+  "confidence": 0.78
+}

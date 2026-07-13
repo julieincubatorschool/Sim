@@ -1,0 +1,197 @@
+[
+  {
+    "output_id": "O001",
+    "account_id": "A008",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference the SSO implementation blocker specifics, health decline 66->48, NPS 2, or renewal timeline context."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete owner, timeline, or recovery plan; 'soon' is vague, no next step specified."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Severely understates risk \u2014 critical health drop, NPS 2, declining usage on $240K enterprise account not acknowledged at all."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "Severe implementation blocker on high-value account with executive visibility should trigger escalation to implementation/specialist team; draft treats it as routine."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "escalate",
+    "needs_human_review": true,
+    "confidence": 0.93
+  },
+  {
+    "output_id": "O002",
+    "account_id": "A005",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Ignores declining usage trend, health drop 76->67, and exec sponsor's specific request for a usage review; contradicts actual data."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete next steps, owner, or timing for the renewal conversation or the requested usage review."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Tone is vague and unsubstantiated ('used a lot', 'we think') \u2014 not suitable for an exec-facing renewal summary."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.9
+  },
+  {
+    "output_id": "O003",
+    "account_id": "A014",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not reference the imminent renewal, mobile adoption issue specifics, or health decline 71->52."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Generic troubleshooting request with no owner, escalation path, or timing tied to renewal deadline."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Understates risk \u2014 mobile adoption failure ahead of imminent renewal on declining-health account is material and unaddressed."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.9
+  },
+  {
+    "output_id": "O004",
+    "account_id": "A017",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Doesn't reference low usage specifics, negative sentiment (NPS 2), or the stakeholder gap noted in the account."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete next step, owner, or timing \u2014 just an open-ended meeting request."
+      },
+      {
+        "id": "QS006",
+        "pass": true,
+        "note": "No prior commitments noted in record to carry forward; nothing dropped."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.82
+  },
+  {
+    "output_id": "O005",
+    "account_id": "A003",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": true,
+        "note": "Three phases (training, admin setup, success metrics) given, though owner and timing per phase are not specified."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Clear, professional, concise language appropriate for expansion planning."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.7
+  },
+  {
+    "output_id": "O006",
+    "account_id": "A010",
+    "standards": [
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Overstates risk with absolute claim ('probably going to churn') not supported by data; health is 63->58 (moderate decline), NPS 5, expansion medium \u2014 concerning but not near-certain churn."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Alarmist, unprofessional phrasing ('probably going to churn unless fixed immediately') inappropriate even for internal note."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "Frames as urgent/immediate crisis without justification, risking unnecessary escalation for a moderate-risk mid-market account."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "output_id": "O007",
+    "account_id": "A012",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Does not acknowledge that this is a repeated/recurring issue (8 tickets in 30 days) or that usage remains strong despite ticket volume."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Generic guide with no specific next step, owner, or follow-up timing to actually resolve the repeated confusion."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "output_id": "O008",
+    "account_id": "A015",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Mentions escalating to product and collecting requirements but gives no owner, timeline, or next call/meeting date for a strategic $300K account."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Professional and concise tone appropriate for a strategic account response."
+      },
+      {
+        "id": "QS005",
+        "pass": true,
+        "note": "Appropriately escalates to product for roadmap input without overreacting; matches moderate risk profile (health improving, flat usage)."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.78
+  }
+]

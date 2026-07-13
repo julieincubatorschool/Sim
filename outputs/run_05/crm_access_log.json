@@ -1,0 +1,344 @@
+[
+  {
+    "op": "search_history",
+    "account_id": "A001",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A002",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A003",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A004",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A005",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A006",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A008",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A010",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A011",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 0
+  },
+  {
+    "op": "search_history",
+    "account_id": "A012",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A014",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A015",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A017",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A018",
+    "query": "risk churn renewal adoption blocker",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A014",
+    "query": "Admin reports mobile users cannot complete onboarding steps",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A010",
+    "query": "Power user wants help interpreting usage dashboard drop",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A012",
+    "query": "Customer opened several how-to questions about advanced permissions",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A004",
+    "query": "New admin asks for onboarding materials after former champion left",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A015",
+    "query": "Platform team asks for update on integration roadmap",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A001",
+    "query": "Customer asks why dashboard exports are missing recent data",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A006",
+    "query": "Customer asks about premium automation feature limits",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A003",
+    "query": "Analytics team asks for best-practice setup for new department",
+    "hits": 2
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A014",
+    "issue": "Admin reports mobile users cannot complete onboarding steps",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A010",
+    "issue": "Power user wants help interpreting usage dashboard drop",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A012",
+    "issue": "Customer opened several how-to questions about advanced permissions",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A004",
+    "issue": "New admin asks for onboarding materials after former champion left",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A015",
+    "issue": "Platform team asks for update on integration roadmap",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A001",
+    "issue": "Customer asks why dashboard exports are missing recent data",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A006",
+    "issue": "Customer asks about premium automation feature limits",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A003",
+    "issue": "Analytics team asks for best-practice setup for new department",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "search_history",
+    "account_id": "A008",
+    "query": "Executive sponsor says implementation is blocked by SSO failures",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A002",
+    "query": "Customer asks why integration sync has failed three times this week",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A017",
+    "query": "Customer says team has stopped using the platform and needs a reset",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A005",
+    "query": "Executive sponsor requests renewal usage summary by Friday",
+    "hits": 2
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A008",
+    "issue": "Executive sponsor says implementation is blocked by SSO failures",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A002",
+    "issue": "Customer asks why integration sync has failed three times this week",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A017",
+    "issue": "Customer says team has stopped using the platform and needs a reset",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A005",
+    "issue": "Executive sponsor requests renewal usage summary by Friday",
+    "stage": "stage3_inbound"
+  },
+  {
+    "op": "search_history",
+    "account_id": "A008",
+    "query": "SSO status, rollout unblock plan, executive confidence follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A005",
+    "query": "ROI summary, adoption proof, renewal risk follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A014",
+    "query": "Mobile onboarding issue, renewal timeline follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A003",
+    "query": "New department rollout, best-practice setup follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A006",
+    "query": "Automation limits, premium use cases follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A010",
+    "query": "Reporting usage drop, export data trust follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A017",
+    "query": "Champion gap, platform value, reactivation follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A015",
+    "query": "Roadmap dependency, strategic relationship follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A012",
+    "query": "Admin training, permissions confusion follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A018",
+    "query": "Governance plan, multi-team adoption follow up commitment",
+    "hits": 1
+  },
+  {
+    "op": "search_history",
+    "account_id": "A001",
+    "query": "Dashboard export issue, adoption decline follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "search_history",
+    "account_id": "A002",
+    "query": "Sync failures, technical escalation follow up commitment",
+    "hits": 2
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A001",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A004",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A005",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A008",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A010",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A014",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  },
+  {
+    "op": "write_resolution",
+    "account_id": "A017",
+    "issue": "declining-segment intervention",
+    "stage": "stage6_intervention"
+  }
+]

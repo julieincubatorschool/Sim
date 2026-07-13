@@ -1,0 +1,973 @@
+[
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T003",
+    "account_id": "A014",
+    "reason": "High-severity escalation requires human approval.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T003",
+      "account_id": "A014",
+      "route": "escalate",
+      "severity": "High",
+      "drafted_action": "Escalate to Product/Engineering immediately (TODAY) to confirm mobile onboarding bug status and ETA for fix. CSM Morgan Lee to communicate fix timeline to admin within 24h. If fix delayed >7 days, escalate to renewal threat protocol. This blocks field-team adoption and renewal is 2026-05-20.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Renewal within 45 days + High severity mobile blocker + declining health (71\u219252) + repeated unresolved ticket = material churn risk. Prior follow-up to 'send mobile onboarding plan' was not sufficient; technical fix required.",
+      "confidence": 0.95,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T004",
+    "account_id": "A010",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T004",
+      "account_id": "A010",
+      "route": "scheduled",
+      "severity": "Medium",
+      "drafted_action": "CSM Taylor Chen to investigate data freshness issue in reporting module within 3 business days. Schedule call with power user to review dashboard exports and confirm whether data is stale or exported correctly. If confirmed data quality issue, escalate to Product. Follow-up by 2026-05-15.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Usage decline confirmed and recurring topic; prior follow-up to investigate data freshness was not closed. Neutral sentiment and no renewal pressure (2026-07-02) allows 3-day window. Medium priority due to multi-department impact.",
+      "confidence": 0.85,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T005",
+    "account_id": "A012",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T005",
+      "account_id": "A012",
+      "route": "immediate",
+      "severity": "Low",
+      "drafted_action": "CSM Riley Patel to send customer the Permissions Configuration Guide (email + Slack) within 24h, referencing prior permissions troubleshooting notes. Offer 30-min office hours if further clarification needed. No follow-up required unless customer requests.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Low severity, enablement-only issue. Prior resolution (permissions guide) applies directly. Neutral sentiment, no renewal/adoption risk. Straight how-to resolution.",
+      "confidence": 0.92,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T008",
+    "account_id": "A004",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T008",
+      "account_id": "A004",
+      "route": "scheduled",
+      "severity": "Medium",
+      "drafted_action": "CSM Riley Patel to deliver onboarding materials + 1:1 enablement session with new admin within 5 business days. Confirm ownership and assign admin as primary contact. Schedule health check 2 weeks post-onboarding to assess adoption recovery. Follow-up by 2026-05-20.",
+      "prior_resolution_used": false,
+      "needs_human_review": true,
+      "rationale": "Ownership transition after champion exit is material risk to renewal (2026-08-20). Medium severity due to health drop (73\u219254) and low engagement signals. Needs proactive re-engagement; cannot be left to self-serve.",
+      "confidence": 0.88,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T009",
+    "account_id": "A015",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T009",
+      "account_id": "A015",
+      "route": "escalate",
+      "severity": "Medium",
+      "drafted_action": "Escalate to Product/Roadmap Owner (TODAY) to confirm integration roadmap status and customer-facing timeline. CSM Riley Patel to schedule call with platform team within 3 business days to provide update and next milestone. Strategic account ($300k); roadmap dependency blocks their rollout.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Strategic enterprise account with high expansion signal and roadmap-dependent rollout. Prior escalation to product was flagged but no resolution documented. Medium severity because health is good (77\u219279) and renewal is Nov 2026, but roadmap gap is blocking customer momentum.",
+      "confidence": 0.82,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T010",
+    "account_id": "A001",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T010",
+      "account_id": "A001",
+      "route": "scheduled",
+      "severity": "Medium",
+      "drafted_action": "CSM Taylor Chen to investigate reporting data freshness issue + dashboard export functionality within 3 business days. If data quality confirmed, escalate to Product. Schedule 30-min call with customer by 2026-05-15 to confirm resolution and rebuild reporting adoption confidence.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "At-risk renewal (2026-07-15, health 81\u219272) with frustrated sentiment on reporting adoption; recurring unresolved issue. Prior follow-up to investigate reporting data was not closed. Medium priority but renewal in ~60 days requires 3-day investigation window + customer commitment.",
+      "confidence": 0.87,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T011",
+    "account_id": "A006",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T011",
+      "account_id": "A006",
+      "route": "immediate",
+      "severity": "Low",
+      "drafted_action": "CSM Riley Patel to send premium automation feature options + pricing summary within 24h (reference prior automation review). Schedule 30-min feature walkthrough + budget discussion within 1 week if customer requests.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Expansion opportunity with high expansion signal and positive sentiment. Low severity, enablement-driven. Prior automation review exists; send premium options + pricing summary per prior follow-up plan.",
+      "confidence": 0.9,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T012",
+    "account_id": "A003",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T012",
+      "account_id": "A003",
+      "route": "immediate",
+      "severity": "Low",
+      "drafted_action": "CSM Morgan Lee to send analytics-team rollout plan + best-practice configuration guide within 24h (reference prior expansion discussion). Offer 1-hour configuration workshop within 2 weeks to accelerate analytics onboarding.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "High-health, high-NPS enterprise expansion request (positive sentiment). Prior expansion discussion and follow-up plan to share rollout exists; execute immediately. No risk, high-satisfaction opportunity.",
+      "confidence": 0.93,
+      "_tier": "haiku"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T001",
+    "account_id": "A008",
+    "reason": "High-severity escalation requires human approval.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T001",
+      "account_id": "A008",
+      "route": "escalate",
+      "severity": "High",
+      "drafted_action": "Escalate to Technical Escalations/SSO specialist team (Engineering on-call) with priority-1 flag; CSM Morgan Lee to loop in executive sponsor within 24 hours with a written remediation timeline. Given renewal in <45 days ($240K Enterprise), also escalate internally to Renewal Risk review with CS leadership by end of week.",
+      "prior_resolution_used": false,
+      "needs_human_review": true,
+      "rationale": "Recurring unresolved SSO blocker plus renewal within 45 days and severe health decline (66->48) requires specialist escalation, not repeat of prior ineffective coordination.",
+      "confidence": 0.9,
+      "_tier": "sonnet"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T002",
+    "account_id": "A002",
+    "reason": "High-severity escalation requires human approval.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T002",
+      "account_id": "A002",
+      "route": "escalate",
+      "severity": "High",
+      "drafted_action": "Escalate integration logs to Integrations Engineering team for root-cause analysis (target: initial diagnosis within 48 hours); CSM Taylor Chen to send customer an interim status update today and schedule a follow-up call once root cause is identified.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Same unresolved sync failure recurring after prior escalation attempt with no root cause found; repeated failures and concerned sentiment warrant specialist engineering escalation rather than another CSM-only follow-up.",
+      "confidence": 0.85,
+      "_tier": "sonnet"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T006",
+    "account_id": "A017",
+    "reason": "Customer-facing content requires human approval before send.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T006",
+      "account_id": "A017",
+      "route": "scheduled",
+      "severity": "Medium",
+      "drafted_action": "CSM Morgan Lee to schedule a stakeholder identification call within 5 business days to find a new champion/sponsor and propose a platform reset plan; follow-up commitment to reconvene by 2026-05-12 with a revised use case.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Repeat of prior unresolved reactivation issue (no champion, declining health) with renewal not imminent; needs structured relationship-rebuilding follow-up, not urgent specialist escalation.",
+      "confidence": 0.75,
+      "_tier": "sonnet"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage3_inbound",
+    "kind": "ticket_action",
+    "ref_id": "T007",
+    "account_id": "A005",
+    "reason": "High-severity escalation requires human approval.",
+    "status": "needs_human_review",
+    "payload": {
+      "ticket_id": "T007",
+      "account_id": "A005",
+      "route": "scheduled",
+      "severity": "High",
+      "drafted_action": "CSM Morgan Lee to compile and deliver renewal usage/ROI summary to executive sponsor by Friday as requested, building on the value snapshot already in progress from 2026-04-23 follow-up; internal review with CS leadership before sending given renewal within 45 days.",
+      "prior_resolution_used": true,
+      "needs_human_review": true,
+      "rationale": "Continuation of existing renewal value-snapshot commitment with a firm customer deadline; high severity due to renewal proximity but has a clear concrete deliverable, so scheduled rather than escalate.",
+      "confidence": 0.85,
+      "_tier": "sonnet"
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C001",
+    "account_id": "A008",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C001",
+      "account_id": "A008",
+      "meeting_brief": {
+        "goals": [
+          "Resolve SSO blockers and complete implementation rollout",
+          "Restore executive confidence in timeline"
+        ],
+        "risks": [
+          "Severe implementation blocker (recurring SSO error for admin users) unresolved for 3+ weeks, renewal is 2026-06-12 (~5 weeks out)",
+          "Health score dropped 66->48 with declining usage (301->245 active users, 105->87 power users over 3 weeks) and NPS of 2",
+          "Executive sponsor sentiment frustrated; 9 tickets in 30 days signals broad dissatisfaction, not isolated issue",
+          "High risk of non-renewal on $240K contract if SSO not resolved before renewal date"
+        ],
+        "talking_points": [
+          "Lead with concrete status update on SSO technical escalation promised on 2026-04-17 \u2014 confirm root cause and fix ETA",
+          "Present a firm rollout unblock plan with dates, not just status \u2014 exec needs to see path to launch",
+          "Acknowledge frustration directly and address executive confidence explicitly before discussing next steps",
+          "Flag renewal timeline risk internally \u2014 5 weeks to renewal with implementation still blocked",
+          "Determine if a temporary workaround for admin SSO exists to unblock rollout while permanent fix is in progress"
+        ],
+        "follow_ups_carried_forward": [
+          "CSM was to coordinate technical escalation for SSO blockers (committed 2026-04-17) \u2014 confirm status/resolution before this meeting",
+          "Recurring SSO error for admin users confirmed by support (2026-04-30) \u2014 needs resolution update"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.88
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C002",
+    "account_id": "A005",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C002",
+      "account_id": "A005",
+      "meeting_brief": {
+        "goals": [
+          "Demonstrate measurable usage value ahead of renewal",
+          "Provide concise ROI/usage summary to executive sponsor"
+        ],
+        "risks": [
+          "Renewal is only 23 days out (2026-05-28) with declining usage trend (299->255 active, 102->91 power users)",
+          "Health score declined 76->67; sponsor sentiment marked concerned",
+          "Executive sponsor explicitly requested usage summary 'by Friday' \u2014 check if this deadline was met; if not, credibility risk"
+        ],
+        "talking_points": [
+          "Open by confirming delivery status of the renewal value snapshot/usage summary committed on 2026-04-23",
+          "Walk through ROI summary highlighting value delivered despite declining raw usage numbers (contextualize the decline)",
+          "Proactively address the usage decline trend before sponsor raises it \u2014 explain drivers and mitigation",
+          "Reinforce medium expansion signal as a positive counterpoint to usage concerns",
+          "Confirm renewal timeline and next steps to close by 2026-05-28"
+        ],
+        "follow_ups_carried_forward": [
+          "Prepare renewal value snapshot (committed 2026-04-23) \u2014 must be finalized",
+          "Deliver executive usage summary requested by Friday (per 2026-04-26 ticket) \u2014 confirm delivery before/at this meeting"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.85
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C003",
+    "account_id": "A014",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C003",
+      "account_id": "A014",
+      "meeting_brief": {
+        "goals": [
+          "Increase field-team mobile onboarding adoption",
+          "Resolve mobile onboarding bug ahead of renewal"
+        ],
+        "risks": [
+          "Renewal in 15 days (2026-05-20) with unresolved mobile onboarding bug that may directly affect renewal decision",
+          "Health score dropped 71->52; usage declining across active (99->87) and power users (37->33)",
+          "NPS of 3 and negative sentiment on mobile issue indicate elevated churn risk given imminent renewal"
+        ],
+        "talking_points": [
+          "Confirm status of the mobile onboarding plan promised on 2026-04-16 \u2014 was it sent, and what was the response?",
+          "Address the mobile onboarding bug directly \u2014 provide fix ETA or workaround given renewal timing",
+          "Discuss renewal timeline explicitly; do not let bug resolution slip past 2026-05-20 without a plan",
+          "Reassess field-team rollout goal in light of the bug \u2014 align on realistic adoption milestones"
+        ],
+        "follow_ups_carried_forward": [
+          "Send mobile onboarding plan (committed 2026-04-16) \u2014 confirm this was completed",
+          "Mobile onboarding bug reported 2026-04-28 flagged as possibly affecting renewal \u2014 needs resolution status"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.82
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C004",
+    "account_id": "A003",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C004",
+      "account_id": "A003",
+      "meeting_brief": {
+        "goals": [
+          "Roll out platform to analytics team",
+          "Establish best-practice configuration for new department"
+        ],
+        "risks": [
+          "No material risk identified; account is healthy and growing with high NPS and expansion signal"
+        ],
+        "talking_points": [
+          "Confirm delivery/receipt of the rollout plan promised on 2026-04-25 and gather feedback",
+          "Walk through best-practice setup recommendations for the new analytics department",
+          "Explore scope and timeline for analytics team rollout as a formal expansion opportunity",
+          "Given strong growth trend (243->294 active, 132->164 power users), discuss whether upsell conversation is timely"
+        ],
+        "follow_ups_carried_forward": [
+          "Share rollout plan for analytics team (committed 2026-04-25) \u2014 confirm delivery and gather feedback in this meeting"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.92
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C005",
+    "account_id": "A006",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C005",
+      "account_id": "A006",
+      "meeting_brief": {
+        "goals": [
+          "Assess premium automation use case",
+          "Understand premium automation feature limits"
+        ],
+        "risks": [
+          "No material risk identified; account healthy with strong growth trend and high NPS"
+        ],
+        "talking_points": [
+          "Follow up on premium automation options sent per 2026-04-22 commitment \u2014 confirm receipt and gather feedback",
+          "Directly answer the customer's question on premium automation feature limits",
+          "Revisit budget approval status (noted as blocker on 2026-04-22) \u2014 offer to loop in sales/finance support if needed",
+          "Given strong growth (77->98 active, 42->54 power users), position premium tier as aligned with current trajectory"
+        ],
+        "follow_ups_carried_forward": [
+          "Send premium automation options (committed 2026-04-22) \u2014 confirm this was completed and discuss response",
+          "Budget approval identified as blocker on 2026-04-22 \u2014 check status"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.9
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C006",
+    "account_id": "A010",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C006",
+      "account_id": "A010",
+      "meeting_brief": {
+        "goals": [
+          "Understand drop in reporting/dashboard usage",
+          "Rebuild trust in report export data accuracy"
+        ],
+        "risks": [
+          "Health declining (63->58) with 6 tickets in 30 days and usage drop concentrated in two departments (104->87 active, 38->27 power users)",
+          "Underlying data freshness issue investigation may still be unresolved \u2014 if so, trust issue could deepen",
+          "Renewal is ~8 weeks out (2026-07-02); unresolved data trust issue could become a renewal risk if not addressed soon"
+        ],
+        "talking_points": [
+          "Provide findings from the data freshness investigation committed on 2026-04-24 \u2014 this is the core open item",
+          "Directly address power user's usage dashboard drop question with data/context on the two affected departments",
+          "Rebuild confidence in export data accuracy with concrete evidence or a remediation timeline",
+          "Monitor for renewal risk signals given ticket volume trend; flag internally if sentiment doesn't improve this call"
+        ],
+        "follow_ups_carried_forward": [
+          "Investigate data freshness issue behind report exports (committed 2026-04-24) \u2014 must report findings this meeting",
+          "Usage drop in reporting module confirmed 2026-04-28 \u2014 provide root cause explanation"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.8
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C007",
+    "account_id": "A017",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C007",
+      "account_id": "A017",
+      "meeting_brief": {
+        "goals": [
+          "Rebuild use case and reactivate team usage",
+          "Identify a new champion/sponsor"
+        ],
+        "risks": [
+          "High churn risk: renewal is 2026-07-22 (~10 weeks out) with health dropped 64->46, NPS at 2, and usage declining for 3+ consecutive weeks (active 21->17->16)",
+          "No identified champion/stakeholder owner \u2014 account is effectively unmanaged on customer side",
+          "Negative sentiment logged on most recent ticket; team reportedly stopped using platform entirely"
+        ],
+        "talking_points": [
+          "Acknowledge the reset request directly and confirm this call is the reset session promised on 4/27 ticket",
+          "Ask explicitly who can serve as new sponsor/champion \u2014 this was the unresolved blocker from 4/9 call",
+          "Review the usage decline trend (21->17->16 active users) and ask what changed operationally",
+          "Propose a concrete reactivation plan: re-onboarding session, updated use case documentation, success plan with the new sponsor once identified",
+          "Given renewal is ~10 weeks away and NPS is 2, set expectation for a follow-up check-in within 2 weeks to assess reset traction"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-09 call: identify new sponsor/champion and propose reset plan (still unresolved)",
+          "From 2026-04-27 ticket: address team's stoppage of platform use and provide reset (still open, High priority)"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.85
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C008",
+    "account_id": "A015",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C008",
+      "account_id": "A015",
+      "meeting_brief": {
+        "goals": [
+          "Confirm integrations roadmap alignment for next rollout",
+          "Maintain strategic relationship health"
+        ],
+        "risks": [
+          "Medium: rollout dependency on roadmap clarity could stall expansion if not resolved, though account health/usage remain strong"
+        ],
+        "talking_points": [
+          "Deliver update on the roadmap escalation to product raised after 4/25 call \u2014 confirm what was escalated and current status",
+          "Address open ticket from platform team requesting integration roadmap update",
+          "Discuss high expansion signal \u2014 explore what platform team needs unblocked to move forward",
+          "Reaffirm usage is healthy and flat-but-stable (active ~260-267, power ~115-119) as a positive baseline for expansion conversation"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-25 call: escalate roadmap question to product \u2014 confirm status/outcome of that escalation"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.82
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C009",
+    "account_id": "A012",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C009",
+      "account_id": "A012",
+      "meeting_brief": {
+        "goals": [
+          "Reduce admin confusion around permissions",
+          "Maintain strong usage while improving enablement"
+        ],
+        "risks": [
+          "Low risk overall \u2014 usage remains strong (active ~260, power ~115-119) and issue is enablement-related, not product/outage; NPS at 4 warrants light monitoring but not urgent action"
+        ],
+        "talking_points": [
+          "Confirm whether the permissions guide promised on 4/23 was delivered and if it resolved the how-to questions",
+          "Walk through advanced permissions model live if guide alone hasn't resolved confusion",
+          "Offer an admin training session given the volume of tickets (8 in 30 days) to reduce repeat inquiries",
+          "Check in on overall satisfaction given NPS of 4 despite strong usage \u2014 identify any underlying friction beyond permissions"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-23 call: provide permissions guide (confirm delivery/effectiveness)"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.85
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C010",
+    "account_id": "A018",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C010",
+      "account_id": "A018",
+      "meeting_brief": {
+        "goals": [
+          "Assess and design multi-team rollout",
+          "Build governance plan to support expansion"
+        ],
+        "risks": [
+          "Minimal risk \u2014 account is healthy and growing (health 79->86, NPS 9, usage growing steadily); primary consideration is executing expansion well, not risk mitigation"
+        ],
+        "talking_points": [
+          "Present/review phased rollout approach drafted per 4/26 commitment",
+          "Discuss governance plan needed to support multi-team adoption \u2014 this was the blocker identified last call",
+          "Highlight strong growth trend (active 244->262->290, power 136->146->162) as validation for expansion readiness",
+          "Align on timeline and next milestones for phased rollout given high expansion signal and no open tickets blocking progress"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-26 call: draft phased rollout approach for multi-team adoption (bring draft to this meeting)"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.88
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C011",
+    "account_id": "A001",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C011",
+      "account_id": "A001",
+      "meeting_brief": {
+        "goals": [
+          "Restore reporting module adoption",
+          "Resolve dashboard export data gap"
+        ],
+        "risks": [
+          "Material renewal risk: health declined 81->72, usage declining for 3 consecutive weeks (active 106->97->82), renewal is 2026-07-15 (~9 weeks out), and customer sentiment logged as frustrated",
+          "Root cause of missing dashboard export data still unresolved since 4/21"
+        ],
+        "talking_points": [
+          "Provide status update on the reporting data issue investigation opened 4/21 \u2014 this is now a two-cycle open item and customer sentiment has shifted to frustrated",
+          "Directly address the dashboard export ticket (missing recent data) with a concrete resolution timeline",
+          "Review reporting usage decline (active 106->82, power 40->25) and connect it explicitly to the export issue as likely cause",
+          "Given renewal proximity (~9 weeks) and declining health score, discuss a recovery plan and set a short follow-up cadence to confirm restoration"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-21 call: investigate reporting data issue (still unresolved, now escalated to frustrated sentiment)"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.8
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage4_concierge",
+    "kind": "meeting_brief",
+    "ref_id": "C012",
+    "account_id": "A002",
+    "reason": "Meeting brief reviewed by CSM before the call.",
+    "status": "needs_human_review",
+    "payload": {
+      "checkin_id": "C012",
+      "account_id": "A002",
+      "meeting_brief": {
+        "goals": [
+          "Stabilize integration data sync",
+          "Resolve repeated sync failures"
+        ],
+        "risks": [
+          "High risk: renewal is 2026-06-30 (~7 weeks out), health dropped 69->61, 7 tickets in 30 days, sync has failed three times in one week per latest ticket, sentiment concerned, and root cause still not identified despite escalation on 4/18"
+        ],
+        "talking_points": [
+          "Provide direct update on integration log escalation from 4/18 \u2014 customer is still waiting on root cause despite repeated failures",
+          "Address the three sync failures this week explicitly; if root cause remains unknown, commit to a specific technical escalation path and timeline",
+          "Given renewal is only ~7 weeks away and this is a High-priority technical issue with no resolution yet, involve engineering/support escalation before or immediately after this call",
+          "Set clear expectation for next update cadence (e.g., 48-72 hours) given customer concern is escalating"
+        ],
+        "follow_ups_carried_forward": [
+          "From 2026-04-18 call: escalate integration logs (still open \u2014 frontline has logs but no root cause identified as of 4/29)"
+        ]
+      },
+      "needs_human_review": true,
+      "confidence": 0.78
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O001",
+    "account_id": "A008",
+    "reason": "Draft failed quality review -> route to escalate.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O001",
+      "account_id": "A008",
+      "standards": [
+        {
+          "id": "QS001",
+          "pass": false,
+          "note": "No mention of health decline (66->48), NPS 2, usage decline, or executive sponsor's specific concerns; entirely generic."
+        },
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No owner, no timeline, no concrete recovery plan steps despite intended action being 'set recovery plan'."
+        },
+        {
+          "id": "QS003",
+          "pass": false,
+          "note": "Severely understates risk; treats critical SSO blocker on a severely declining, low-NPS enterprise account as a minor ongoing issue with no risk framing."
+        },
+        {
+          "id": "QS005",
+          "pass": false,
+          "note": "Severe implementation blocker on $240K enterprise account with NPS 2 and declining health needs specialist/escalation involvement; draft implies routine handling."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "escalate",
+      "needs_human_review": true,
+      "confidence": 0.93
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O002",
+    "account_id": "A005",
+    "reason": "Draft failed quality review -> route to author.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O002",
+      "account_id": "A005",
+      "standards": [
+        {
+          "id": "QS001",
+          "pass": false,
+          "note": "Does not reference declining usage trend, health drop (76->67), or the exec sponsor's specific usage review request."
+        },
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No concrete next steps, owner, or timing for the renewal conversation; vague claim without support."
+        },
+        {
+          "id": "QS004",
+          "pass": false,
+          "note": "Tone is casual and unsubstantiated ('used the product a lot') rather than professional and data-backed for a renewal summary."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "author",
+      "needs_human_review": true,
+      "confidence": 0.9
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O003",
+    "account_id": "A014",
+    "reason": "Draft failed quality review -> route to escalate.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O003",
+      "account_id": "A014",
+      "standards": [
+        {
+          "id": "QS001",
+          "pass": false,
+          "note": "Ignores the imminent renewal timeline and known mobile adoption issue context; treats it as a generic login problem."
+        },
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No owner, no timing, and 'try logging in again' is not a concrete recovery action tied to renewal deadline."
+        },
+        {
+          "id": "QS003",
+          "pass": false,
+          "note": "Understates risk; renewal is imminent with declining health (71->52) and low NPS, but draft treats issue as trivial."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "escalate",
+      "needs_human_review": true,
+      "confidence": 0.88
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O004",
+    "account_id": "A017",
+    "reason": "Draft failed quality review -> route to author.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O004",
+      "account_id": "A017",
+      "standards": [
+        {
+          "id": "QS001",
+          "pass": false,
+          "note": "Does not acknowledge low usage, negative sentiment (NPS 2), or lack of clear stakeholder owner explicitly."
+        },
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No concrete next step, owner, or timing; 'want to meet sometime' is vague with no proposed date or agenda."
+        },
+        {
+          "id": "QS006",
+          "pass": false,
+          "note": "No reference to any prior commitments or unresolved follow-ups; unclear if any exist but draft gives no indication they were checked."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "author",
+      "needs_human_review": true,
+      "confidence": 0.8
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O005",
+    "account_id": "A003",
+    "reason": "Draft failed quality review -> route to author.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O005",
+      "account_id": "A003",
+      "standards": [
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "Phases are named but no owner assigned and no timing/dates given for each phase or overall kickoff."
+        },
+        {
+          "id": "QS004",
+          "pass": false,
+          "note": "Reasonably professional but too brief/generic for an expansion plan; lacks specificity expected for a high-health, high-expansion enterprise account."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "author",
+      "needs_human_review": true,
+      "confidence": 0.75
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O006",
+    "account_id": "A010",
+    "reason": "Draft failed quality review -> route to escalate.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O006",
+      "account_id": "A010",
+      "standards": [
+        {
+          "id": "QS003",
+          "pass": false,
+          "note": "Overstates risk with absolute claim ('probably going to churn') not supported by data; health is 63->58 (moderate decline), NPS 5, expansion signal medium \u2014 concerning but not churn-imminent."
+        },
+        {
+          "id": "QS004",
+          "pass": false,
+          "note": "Alarmist, unprofessional tone unsuitable for internal risk note; lacks data-driven framing."
+        },
+        {
+          "id": "QS005",
+          "pass": false,
+          "note": "Escalates via alarming language without specifying the specialist path (e.g., reporting/eng team) or urgency justification tied to actual severity."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "escalate",
+      "needs_human_review": true,
+      "confidence": 0.85
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O007",
+    "account_id": "A012",
+    "reason": "Draft failed quality review -> route to author.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O007",
+      "account_id": "A012",
+      "standards": [
+        {
+          "id": "QS001",
+          "pass": false,
+          "note": "Does not reference the repeated nature of permissions tickets (8 in 30 days) or that usage remains strong despite ticket volume."
+        },
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No owner, no timing, no concrete plan to address the repeated-ticket pattern beyond sending a generic guide."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "author",
+      "needs_human_review": true,
+      "confidence": 0.85
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage5_quality",
+    "kind": "quality_correction",
+    "ref_id": "O008",
+    "account_id": "A015",
+    "reason": "Draft failed quality review -> route to author.",
+    "status": "needs_human_review",
+    "payload": {
+      "output_id": "O008",
+      "account_id": "A015",
+      "standards": [
+        {
+          "id": "QS002",
+          "pass": false,
+          "note": "No owner or timing specified for requirements collection or product escalation; vague on next steps for a strategic account."
+        },
+        {
+          "id": "QS004",
+          "pass": false,
+          "note": "Tone is acceptable but underwhelming for a $300K strategic account roadmap concern; lacks reassurance specificity."
+        },
+        {
+          "id": "QS005",
+          "pass": true,
+          "note": "Appropriately proposes escalation to product for a genuine roadmap concern without overreacting given flat usage and moderate health."
+        }
+      ],
+      "overall_pass": false,
+      "correction_routing": "author",
+      "needs_human_review": true,
+      "confidence": 0.8
+    }
+  },
+  {
+    "run_id": "run_03",
+    "stage": "stage6_intervention",
+    "kind": "intervention_plan",
+    "ref_id": "Product-blocker-driven decline entering renewal window",
+    "account_id": "PORTFOLIO",
+    "reason": "Intervention requires sign-off before deploy.",
+    "status": "needs_human_review",
+    "payload": {
+      "segment": "Product-blocker-driven decline entering renewal window",
+      "accounts": [
+        "A001",
+        "A004",
+        "A005",
+        "A008",
+        "A010",
+        "A014",
+        "A017"
+      ],
+      "root_cause": "Two intertwined drivers span this batch: (1) unresolved product blockers are suppressing adoption and satisfaction \u2014 dashboard/report exports (A001, A010 data-freshness trust), SSO implementation (A008), and mobile onboarding bug (A014); and (2) stakeholder/ownership vacuums are accelerating disengagement where the blocker isn't the primary issue \u2014 champion departure (A004), no clear owner/use case (A017), and unproven ROI into renewal (A005). All show sharp 14-day health drops, 12\u201340% active-user declines, power-user erosion, and NPS 2\u20136, and every account has a renewal within ~5\u201316 weeks.",
+      "playbook_steps": [
+        "IMMEDIATE (by 2026-05-01): Deliver A005 executive usage/ROI summary before the Friday sponsor deadline \u2014 CSM drafts, RevOps pulls usage data; renewal is in 34 days, this commitment is already promised and cannot slip.",
+        "IMMEDIATE (by 2026-04-30): Escalate the three hard product blockers to Product/Eng with severity and renewal dates attached \u2014 A014 mobile onboarding bug (renewal 22 days), A008 SSO (unresolved since 2026-04-17, $240k), A001 dashboard exports (unresolved since 2026-04-21); CSM opens escalation, Support Eng owns triage, request committed ETAs within 48h.",
+        "By 2026-05-02: CSM sends holding/acknowledgement note (human-approved) to A001, A008, A014 confirming the blocker is escalated with an owner and expected update date \u2014 restores trust and closes the 'status unclear' gap flagged on A008.",
+        "By 2026-05-05: Launch stakeholder-recovery motion for ownership-vacuum accounts \u2014 A004 (complete new-admin onboarding, map replacement champion), A017 (re-run use-case discovery, identify an owner), A005 (confirm sponsor + secondary contact); CSM leads, book 30-min calls.",
+        "By 2026-05-06: Open data-freshness investigation for A010 report-export trust issue (raised 2026-04-24) \u2014 CSM logs to Product with A001's export blocker for shared root-cause analysis; do not treat A010 as generic churn, it is a data-quality trust problem.",
+        "By 2026-05-08: Build renewal-sequenced save plan ranked by date/value \u2014 A014 (05-20), A005 (05-28), A008 (06-12), A010 (07-02), A001 (07-15), A017 (07-22), A004 (08-20); CS Lead assigns exec sponsor coverage for A008 ($240k) and A005 ($175k).",
+        "Weekly through renewal: CSM reviews health, active-user, and power-user trend per account in portfolio standup; re-escalate any blocker missing its committed ETA."
+      ],
+      "success_metric": "Health-score recovery: net-positive 14-day health trend on at least 5 of 7 accounts by their respective renewal dates, with zero unplanned churn among the four renewals closing before 2026-07-15 (A014, A005, A008, A001).",
+      "measurement_plan": "Baseline = each account's current (post-decline) health score, 2-week active-user count, and power-user count as of 2026-04-28, plus current NPS. Compare weekly against baseline; primary read is health-trend reversal and active-user stabilization/recovery. Confirm blocker resolution (export, SSO, mobile, data-freshness) as a leading indicator. Terminal read at each renewal date: renewed vs. churned/downgraded, and NPS re-measured post-intervention. Segment succeeds if health reverses on 5/7 and the four near-term renewals close.",
+      "needs_human_review": true,
+      "confidence": 0.78
+    }
+  }
+]

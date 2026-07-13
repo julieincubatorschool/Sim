@@ -1,0 +1,25 @@
+{
+  "segment": "Unresolved product blockers driving adoption collapse pre-renewal",
+  "accounts": [
+    "A001",
+    "A004",
+    "A005",
+    "A008",
+    "A010",
+    "A014",
+    "A017"
+  ],
+  "root_cause": "Across the batch, health decline and active/power-user drop-off trace to specific unresolved product blockers that stall the workflows customers renew for: dashboard/report export (A001 since 04-21, A010 data freshness since 04-24), SSO rollout (A008 since 04-17), mobile onboarding bug (A014 since 04-16), plus loss of ownership (A004 champion departure, A017 no stakeholder). The common thread is not feature gaps but blockers left open 2-6 weeks while renewals approach, compounded by no reinforced value/ROI story (A005 needs ROI summary, low NPS across segment).",
+  "playbook_steps": [
+    "TIER 1 (renewal <=45d: A005 5/28, A014 5/20, A008 6/12) \u2014 CSM opens same-day exec touch: for A005 draft the concise ROI/usage summary the sponsor requested by Fri and book the usage review; for A014 escalate the mobile onboarding bug (open since 4/16) to Eng with renewal-blocker priority and schedule renewal call this week; for A008 escalate SSO blocker (open since 4/17) to Eng+Implementation lead as sev-high with a committed unblock date.",
+    "Product/Eng: CSM to file/relink blocker tickets with renewal date and ACV context so triage reflects revenue risk (A008 $240k, A005 $175k, A014 $83k); require a target resolution date on each before customer commitment is made.",
+    "TIER 2 (renewal 65-85d: A001 7/15, A010 7/2, A017 7/22) \u2014 CSM confirms the export/freshness blockers (A001 dashboard export, A010 report freshness) are on the same Eng fix track; A001 also needs a reporting-module re-adoption plan for the 25 remaining power users (down from 40).",
+    "Ownership recovery: for A004 (champion left) and A017 (no owner), CSM to identify and onboard a new admin/champion within 7 days \u2014 send tailored re-onboarding path and book a working session; if no responsive owner surfaces for A017 ($16k, minimal engagement), flag to manager for save-vs-managed-decline decision.",
+    "All accounts: CSM sends a human-approved status note acknowledging the specific open blocker, the fix ETA, and a value checkpoint \u2014 no generic outreach.",
+    "CS lead: weekly review of this cohort until each blocker is closed and health movement reverses; carry forward every open blocker date so none slips again."
+  ],
+  "success_metric": "Health score recovery and renewal outcome: reverse the 2-week health decline and secure on-time renewal for each account (weighted to the $498k+ at-risk ARR in A005/A008/A014).",
+  "measurement_plan": "Baseline = current health scores (A001 72, A004 54, A005 67, A008 48, A010 58, A014 52, A017 46) and active-user counts at intervention start. Track blocker closure dates, health, and active/power-user counts weekly. Success at renewal: each blocker resolved, health trending up vs the pre-intervention baseline, and renewal closed on/before its date. Measure over each account's window to renewal (22 days for A014 through 85 days for A017), with a mid-point check at 3 weeks.",
+  "needs_human_review": true,
+  "confidence": 0.72
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "output_id": "O001",
+    "account_id": "A008",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "No mention of health decline (66->48), NPS 2, usage decline, or the severity of implementation blockers; generic 'checking' language ignores context."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No concrete owner, timeline, or recovery plan steps given; 'update you soon' is vague."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Fails to acknowledge severe risk signals (health drop, NPS 2, declining usage) present in account data; understates risk to an exec sponsor."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "SSO blocker on a $240K enterprise account with NPS 2 warrants escalation to implementation/support specialist; draft treats it as routine."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "escalate",
+    "needs_human_review": true,
+    "confidence": 0.92
+  },
+  {
+    "output_id": "O002",
+    "account_id": "A005",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Ignores declining usage trend, health drop (76->67), and exec sponsor's specific request for a usage review ahead of renewal."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No specific usage data, next step, owner, or timing for the renewal conversation; 'used a lot' is unsupported and vague."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Tone is informal/unsubstantiated for an enterprise renewal summary meant to support a data-driven conversation."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.9
+  },
+  {
+    "output_id": "O003",
+    "account_id": "A014",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "No reference to the imminent renewal, mobile adoption issue specifics, or NPS 3 sentiment context."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No owner, timing, or structured onboarding recovery plan; simply asks users to retry login."
+      },
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Understates renewal risk given health drop (71->52) and adoption issue just before renewal; treats it as a minor glitch."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.9
+  },
+  {
+    "output_id": "O004",
+    "account_id": "A017",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Doesn't reference low usage, negative sentiment (NPS 2), or the lack of a clear stakeholder owner noted in the account."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "'Do you want to meet sometime?' has no specific time, agenda, or owner; too generic for a re-engagement effort."
+      },
+      {
+        "id": "QS006",
+        "pass": false,
+        "note": "No indication of any prior commitments or open items being carried forward; unclear if this is the first or nth outreach attempt."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.82
+  },
+  {
+    "output_id": "O005",
+    "account_id": "A003",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "Phases are named but lack owner assignment and timing/dates for each phase; not yet actionable."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Tone is professional and concise, appropriate for a customer-facing expansion plan."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.85
+  },
+  {
+    "output_id": "O006",
+    "account_id": "A010",
+    "standards": [
+      {
+        "id": "QS003",
+        "pass": false,
+        "note": "Health 63->58 with medium expansion signal and moderate ticket increase does not support 'probably going to churn'; overstates risk for a mid-market account with only moderate decline."
+      },
+      {
+        "id": "QS004",
+        "pass": false,
+        "note": "Alarmist and unprofessional phrasing ('probably going to churn') inappropriate for an internal risk note meant to inform manager review."
+      },
+      {
+        "id": "QS005",
+        "pass": false,
+        "note": "Frames as urgent churn escalation without justification; risk level does not warrant this framing, unnecessary escalation trigger."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "escalate",
+    "needs_human_review": true,
+    "confidence": 0.88
+  },
+  {
+    "output_id": "O007",
+    "account_id": "A012",
+    "standards": [
+      {
+        "id": "QS001",
+        "pass": false,
+        "note": "Doesn't acknowledge that this is a repeated/recurring issue (8 tickets in 30 days) despite strong usage; treats it as a first-time question."
+      },
+      {
+        "id": "QS002",
+        "pass": false,
+        "note": "No specific next step, owner, or timing to address the root cause of repeated permissions confusion (e.g., training session, admin review)."
+      }
+    ],
+    "overall_pass": false,
+    "correction_routing": "author",
+    "needs_human_review": true,
+    "confidence": 0.83
+  },
+  {
+    "output_id": "O008",
+    "account_id": "A015",
+    "standards": [
+      {
+        "id": "QS002",
+        "pass": true,
+        "note": "Provides a concrete next step (collect requirements, escalate to product) though timing/owner could be more specific; acceptable baseline."
+      },
+      {
+        "id": "QS004",
+        "pass": true,
+        "note": "Tone is professional, concise, and appropriately calibrated for a strategic account roadmap response."
+      },
+      {
+        "id": "QS005",
+        "pass": true,
+        "note": "Appropriately escalates the roadmap concern to product without overstating urgency for a stable, high-health strategic account."
+      }
+    ],
+    "overall_pass": true,
+    "correction_routing": "none",
+    "needs_human_review": false,
+    "confidence": 0.78
+  }
+]

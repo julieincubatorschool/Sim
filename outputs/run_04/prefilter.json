@@ -1,0 +1,119 @@
+{
+  "flagged": [
+    {
+      "account_id": "A001",
+      "reasons": [
+        "health dropped 81->72",
+        "usage trend declining",
+        "active users -23%"
+      ]
+    },
+    {
+      "account_id": "A002",
+      "reasons": [
+        "health dropped 69->61",
+        "ticket spike (7/30d)",
+        "low NPS (4)"
+      ]
+    },
+    {
+      "account_id": "A003",
+      "reasons": [
+        "high expansion signal"
+      ]
+    },
+    {
+      "account_id": "A004",
+      "reasons": [
+        "health dropped 73->54",
+        "usage trend declining",
+        "ticket spike (5/30d)",
+        "low NPS (3)",
+        "active users -40%"
+      ]
+    },
+    {
+      "account_id": "A005",
+      "reasons": [
+        "health dropped 76->67",
+        "usage trend declining",
+        "active users -15%"
+      ]
+    },
+    {
+      "account_id": "A006",
+      "reasons": [
+        "high expansion signal"
+      ]
+    },
+    {
+      "account_id": "A008",
+      "reasons": [
+        "health dropped 66->48",
+        "usage trend declining",
+        "ticket spike (9/30d)",
+        "low NPS (2)",
+        "active users -19%"
+      ]
+    },
+    {
+      "account_id": "A010",
+      "reasons": [
+        "health dropped 63->58",
+        "usage trend declining",
+        "ticket spike (6/30d)",
+        "active users -16%"
+      ]
+    },
+    {
+      "account_id": "A011",
+      "reasons": [
+        "high expansion signal"
+      ]
+    },
+    {
+      "account_id": "A012",
+      "reasons": [
+        "ticket spike (8/30d)",
+        "low NPS (4)"
+      ]
+    },
+    {
+      "account_id": "A014",
+      "reasons": [
+        "health dropped 71->52",
+        "usage trend declining",
+        "low NPS (3)",
+        "active users -12%"
+      ]
+    },
+    {
+      "account_id": "A015",
+      "reasons": [
+        "high expansion signal"
+      ]
+    },
+    {
+      "account_id": "A017",
+      "reasons": [
+        "health dropped 64->46",
+        "usage trend declining",
+        "ticket spike (6/30d)",
+        "low NPS (2)",
+        "active users -24%"
+      ]
+    },
+    {
+      "account_id": "A018",
+      "reasons": [
+        "high expansion signal"
+      ]
+    }
+  ],
+  "skipped": [
+    "A007",
+    "A009",
+    "A013",
+    "A016"
+  ]
+}

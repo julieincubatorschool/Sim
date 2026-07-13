@@ -1,0 +1,82 @@
+{
+  "ranked": [
+    {
+      "account_id": "A014",
+      "priority_score": 0.98,
+      "reason": "Renewal in 22 days ($83k) with a 19-point health collapse, NPS 3, and an unresolved mobile onboarding bug (reported today) actively driving field-team adoption loss; extremely narrow window to reverse before decision."
+    },
+    {
+      "account_id": "A005",
+      "priority_score": 0.97,
+      "reason": "Renewal in 34 days ($175k enterprise), health down 76\u219267, usage declining into renewal, and an executive sponsor has explicitly requested a renewal usage/ROI summary by Fri 5/1 \u2014 hard deadline requiring immediate senior CS ownership."
+    },
+    {
+      "account_id": "A008",
+      "priority_score": 0.95,
+      "reason": "Highest contract value at risk in batch ($240k), NPS 2, highest ticket volume (9/30d), unresolved SSO blocker since 4/17 with an unclear escalation status, renewal in 14 weeks \u2014 needs senior verification that escalation is actually moving."
+    },
+    {
+      "account_id": "A002",
+      "priority_score": 0.92,
+      "reason": "Enterprise $128k contract, renewal in 10 weeks, NPS 4, unresolved integration/sync failures since 4/18 driving ticket spike; committed integration-log escalation must be confirmed as executed now."
+    },
+    {
+      "account_id": "A017",
+      "priority_score": 0.75,
+      "reason": "Severe dissatisfaction (NPS 2) and near-zero power users with no stakeholder champion; low contract value ($16k) but reactivation-call follow-up from 4/9 is overdue and must be executed before further erosion ahead of 15-week renewal."
+    },
+    {
+      "account_id": "A001",
+      "priority_score": 0.72,
+      "reason": "Health falling fast (81\u219272) with reporting adoption collapse and an unresolved dashboard export blocker since 4/21; NPS 6 and 11-week renewal give some room, but power-user attrition needs prompt high-touch intervention."
+    },
+    {
+      "account_id": "A004",
+      "priority_score": 0.68,
+      "reason": "Sharpest usage collapse in batch (-40% active users) and NPS 3 following champion departure; low contract value ($18k) and 16-week runway lower urgency relative to top tier, but ownership vacuum needs fast re-engagement via new admin."
+    },
+    {
+      "account_id": "A010",
+      "priority_score": 0.5,
+      "reason": "Moderate decline concentrated in reporting module with an identified but uninvestigated data-freshness trust issue; 9-week renewal window and mid-market value ($74k) warrant timely but not emergency follow-up."
+    },
+    {
+      "account_id": "A012",
+      "priority_score": 0.45,
+      "reason": "Large contract ($190k) with stable-but-flat usage and ticket spike from permission-model confusion; committed permissions guide (4/23) should be delivered promptly, but no acute churn signal given 14-week renewal."
+    },
+    {
+      "account_id": "A015",
+      "priority_score": 0.2,
+      "reason": "Overall healthy and improving ($300k enterprise, 25-week runway); integrations roadmap question is a strategic conversation, not a risk \u2014 schedule routine follow-up."
+    },
+    {
+      "account_id": "A006",
+      "priority_score": 0.15,
+      "reason": "Strong health and growth trajectory; expansion opportunity blocked only by customer-side budget approval \u2014 sales-motion follow-up, no CS risk."
+    },
+    {
+      "account_id": "A003",
+      "priority_score": 0.15,
+      "reason": "Strong health, growth, and NPS 9; analytics team expansion rollout plan follow-up is due but this is a growth motion, not a risk item."
+    },
+    {
+      "account_id": "A011",
+      "priority_score": 0.12,
+      "reason": "Healthy, growing engagement and NPS 8 with expansion interest from legal ops; long renewal runway, routine expansion follow-up only."
+    },
+    {
+      "account_id": "A018",
+      "priority_score": 0.12,
+      "reason": "High satisfaction and growth ($260k enterprise); governance plan for multi-team rollout is a resolvable expansion task, not a risk."
+    }
+  ],
+  "portfolio_patterns": [
+    "Reporting/dashboard module failures are a recurring root cause across A001, A010, and (secondarily) A012 \u2014 export/data-trust issues are eroding usage and satisfaction in the same product area across multiple accounts; suggests a product-level defect or gap worth engineering review rather than three separate account-level fixes.",
+    "Unresolved technical blockers sitting past committed escalation timelines appear across the highest-risk accounts \u2014 A002 (integration sync, since 4/18), A008 (SSO, since 4/17, escalation status unclear), A001 (dashboard export, since 4/21), and A014 (mobile onboarding bug, reported today) \u2014 indicating a systemic gap in escalation follow-through/tracking, not isolated incidents.",
+    "Stakeholder/champion vacuums are driving risk independent of product issues in A004 (champion departure) and A017 (no champion since reactivation) \u2014 both need renewed executive sponsorship plays; low contract value in both means efficient, templated re-engagement motions could apply to both simultaneously.",
+    "Renewal-window compression is concentrated in Q2: A014 (22 days), A005 (34 days), A008 (14 weeks), A002 (10 weeks), A001 (11 weeks), and A010 (9 weeks) all renew within roughly the next quarter while showing active health decline \u2014 this cluster represents the portfolio's core near-term revenue risk (~$742k combined) and warrants a coordinated senior CS renewal task force rather than account-by-account handling.",
+    "A clear healthy cohort (A003, A006, A011, A015, A018) shares rising health scores, NPS 8-9, and active expansion signals \u2014 these accounts should be shifted to a lighter-touch cadence so CS bandwidth can be reallocated to the at-risk cluster above."
+  ],
+  "confidence": 0.85
+}

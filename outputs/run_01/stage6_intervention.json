@@ -1,0 +1,26 @@
+{
+  "segment": "Data-trust & adoption-erosion cohort (high-risk, near-term renewals)",
+  "accounts": [
+    "A001",
+    "A004",
+    "A005",
+    "A008",
+    "A010",
+    "A014",
+    "A017"
+  ],
+  "root_cause": "A shared trust-and-adoption collapse driven by unresolved product blockers (dashboard/report export data-freshness on A001/A010, SSO implementation stall on A008, mobile onboarding bug on A014) compounding into steep active-user and power-user attrition (12-40% over 2 weeks), while ownership gaps (champion departed A004, no stakeholder owner A017) and unproven ROI (sponsor request A005) remove anyone able to defend the platform's value ahead of near-term renewals.",
+  "playbook_steps": [
+    "TRIAGE (by EOD today): CSM assigns each account a workstream: (a) product-blocker accounts A001/A010/A008/A014, (b) ownership-reset accounts A004/A017, (c) ROI-defense account A005. Confidence and dates verified against latest telemetry.",
+    "A005 \u2014 CSM drafts concise ROI/usage summary for exec sponsor and routes to human review TODAY to meet Fri 2026-04-26 deadline; include usage trend, value delivered, and renewal path (renewal 2026-05-28, ~32 days).",
+    "A014 \u2014 CSM escalates mobile onboarding bug (reported 2026-04-28) to Support/Eng with SEV tied to imminent 2026-05-20 renewal; request ETA within 48h and interim workaround for field team; CSM books admin check-in to address negative sentiment.",
+    "A008 \u2014 CSM + Solutions Engineer open joint SSO unblock session this week; $240k account with 9 tickets/30d and 2026-06-12 renewal warrants named implementation owner and daily-standup until SSO resolved.",
+    "A001 & A010 \u2014 CSM consolidates the dashboard/report export data-freshness defect into one Eng ticket (shared root cause); confirm fix ETA, then run guided reporting-module re-adoption session targeting lapsed power users (A001 40\u219225, A010 two departments).",
+    "A004 & A017 \u2014 CSM launches ownership-reset: identify/confirm new admin (A004) or executive stakeholder (A017), schedule use-case realignment + reactivation call within 7 days; prepare onboarding path for new champion.",
+    "ALL \u2014 CSM logs each open blocker with owner and ETA in the account record; weekly cohort review to track health/usage recovery and carry forward unresolved follow-ups (A010 export trust issue is a pre-existing open item)."
+  ],
+  "success_metric": "Recovery of weekly active users to within 5% of the pre-decline (2-weeks-prior) baseline across the cohort, with each account's named blocker closed.",
+  "measurement_plan": "Baseline = active-user counts and health scores at the start of the 2-week decline window plus current ticket volume/NPS per account. Compare weekly active users, power-user counts (A001 reporting, A004 usage), and health score against that baseline over a 6-week window (before earliest renewal 2026-05-20). Track blocker closure (A014 mobile, A008 SSO, A001/A010 export freshness) and NPS/ticket-rate movement as leading indicators; success confirmed when usage stabilizes/reverses and blockers are resolved ahead of each renewal date.",
+  "needs_human_review": true,
+  "confidence": 0.72
+}
